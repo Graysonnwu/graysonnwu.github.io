@@ -1,0 +1,2919 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08090b">
+<meta name="description" content="Explore PixeLuxe Studio’s freeform acrylic lenses. Turn each lens to see how it bends light into an image.">
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="./favicon.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<title>PixeLuxe Studio</title>
+<style>
+  @font-face {
+    font-family: Manrope;
+    src: url("data:font/woff2;base64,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") format("woff2");
+    font-style: normal;
+    font-weight: 200 500;
+    font-display: swap;
+  }
+  :root {
+    --bg: #08090b;
+    --ink: #f1ede4;
+    --muted: #7c7972;
+    --line: rgba(241, 237, 228, 0.10);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  header {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 30;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px clamp(24px, 4.5vw, 60px);
+    pointer-events: none;
+  }
+  header a { pointer-events: auto; }
+  .brand {
+    font-size: 13px;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: rgba(241, 237, 228, 0.9);
+  }
+  .nav-link {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    transition: color 0.3s;
+  }
+  .nav-link:hover { color: var(--ink); }
+
+  /* Single shared fixed WebGL gallery stage (zero extra GPU contexts across Act I & Act II) */
+  #gl {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  #galleryStatus {
+    position: fixed;
+    z-index: 2;
+    inset: 32% 24px auto;
+    margin: auto;
+    max-width: 36ch;
+    text-align: center;
+    color: var(--ink);
+  }
+  .gallery-unavailable #track { height: 100vh; height: 100svh; }
+  .gallery-unavailable #gl, .gallery-unavailable #hint,
+  .gallery-unavailable #moreGate, .gallery-unavailable #extraTrack { display: none; }
+
+  /* Act I scroll track: Moon -> Portrait -> Logo */
+  .scroll-track {
+    position: relative;
+    height: 255vh;
+    height: 255svh;
+    width: 100%;
+    z-index: 5;
+  }
+  .stage {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+    min-height: 620px;
+    width: 100%;
+    overflow: hidden;
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .stage:active { cursor: grabbing; }
+
+  /* Bottom-left headline with rolling word drum (Act I) */
+  .stage-copy {
+    position: absolute;
+    left: clamp(24px, 4.5vw, 60px);
+    bottom: clamp(42px, 8vh, 88px);
+    max-width: 430px;
+    z-index: 6;
+    pointer-events: none;
+  }
+  .stage-copy h1, .extra-caption h2 {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 200;
+    font-size: clamp(28px, 3.1vw, 44px);
+    line-height: 1.24;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+  .word-drum {
+    display: block;
+    position: relative;
+    height: 1.54em;
+    margin-top: -0.04em;
+    overflow: hidden;
+    perspective: 420px;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 7%, #000 93%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  }
+  .drum-word {
+    position: absolute;
+    left: 0;
+    top: 0.04em;
+    line-height: 1.32em;
+    white-space: nowrap;
+    transform-origin: left center;
+    will-change: transform, opacity;
+  }
+  .hint {
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+    transition: opacity 0.8s ease;
+  }
+  .hint.faded { opacity: 0; }
+
+  /* Full-bleed darkroom interlude banner (#contact): sits cleanly between Act I and lazy Act II */
+  .about {
+    position: relative;
+    z-index: 15;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(92px, 12vh, 140px) clamp(24px, 4.5vw, 60px) clamp(24px, 3.2vh, 36px);
+    background: #060708;
+    border-top: 1px solid rgba(241, 237, 228, 0.08);
+    border-bottom: 1px solid rgba(241, 237, 228, 0.08);
+    overflow: hidden;
+  }
+  .about-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 64% 50%;
+    filter: contrast(1.03) brightness(0.95);
+    pointer-events: none;
+    user-select: none;
+  }
+  .about::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(to bottom, rgba(6, 7, 8, 0.72) 0%, rgba(6, 7, 8, 0.0) 18%),
+      linear-gradient(90deg, rgba(6, 7, 8, 0.92) 0%, rgba(6, 7, 8, 0.72) 38%, rgba(6, 7, 8, 0.12) 66%, rgba(6, 7, 8, 0.06) 100%),
+      linear-gradient(to top, rgba(6, 7, 8, 0.90) 0%, rgba(6, 7, 8, 0.24) 22%, rgba(6, 7, 8, 0.0) 40%);
+    pointer-events: none;
+    z-index: 1;
+  }
+  .about-main {
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+    margin: auto 0;
+    padding: 18px 0 36px;
+  }
+  .about-kicker {
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: rgba(241, 237, 228, 0.44);
+    margin-bottom: 20px;
+  }
+  .about-main p {
+    font-size: clamp(22px, 2.2vw, 30px);
+    font-weight: 200;
+    line-height: 1.44;
+    letter-spacing: -0.015em;
+    color: rgba(241, 237, 228, 0.92);
+  }
+  .about-contact {
+    margin-top: 34px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .about-contact-label {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(241, 237, 228, 0.38);
+  }
+  .about-main .mail {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+    font-size: clamp(19px, 1.75vw, 24px);
+    font-weight: 300;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    border-bottom: 1px solid rgba(241, 237, 228, 0.26);
+    padding-bottom: 4px;
+    transition: border-color 0.3s ease, color 0.3s ease;
+  }
+  .about-main .mail .arrow {
+    font-size: 0.78em;
+    opacity: 0.55;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+  .about-main .mail:hover { border-color: rgba(241, 237, 228, 0.88); color: #fff; }
+  .about-main .mail:hover .arrow { opacity: 0.95; transform: translate(2px, -2px); }
+
+  /* Verified social links row (Instagram featured first) */
+  .socials {
+    margin-top: 26px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 22px;
+  }
+  .socials a {
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 0.12em;
+    color: rgba(241, 237, 228, 0.48);
+    padding-bottom: 2px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.25s ease, border-color 0.25s ease;
+  }
+  .socials a.primary {
+    color: rgba(241, 237, 228, 0.86);
+    border-bottom-color: rgba(241, 237, 228, 0.28);
+  }
+  .socials a:hover {
+    color: #fff;
+    border-bottom-color: rgba(241, 237, 228, 0.72);
+  }
+
+  .about-foot {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(241, 237, 228, 0.11);
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 0.06em;
+    color: rgba(241, 237, 228, 0.46);
+  }
+  .about-credits {
+    justify-self: end;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px 22px;
+  }
+  .credit-link {
+    font-weight: 400;
+    color: rgba(241, 237, 228, 0.76);
+    border-bottom: 1px solid rgba(241, 237, 228, 0.16);
+    padding-bottom: 1px;
+    transition: color 0.25s ease, border-color 0.25s ease;
+  }
+  .credit-link:hover {
+    color: #fff;
+    border-bottom-color: rgba(241, 237, 228, 0.8);
+  }
+
+  /* Intentional "Scroll for more ↓" overscroll gate + lazy-load cue */
+  .more-gate {
+    appearance: none;
+    background: none;
+    border: 0;
+    color: rgba(241, 237, 228, 0.62);
+    font: inherit;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    cursor: pointer;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 12px;
+    transition: color 0.25s ease;
+  }
+  .more-gate:hover { color: var(--ink); }
+  .more-gate-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .more-arrow {
+    display: inline-block;
+    font-size: 13px;
+    animation: gentleBob 2.4s ease-in-out infinite;
+  }
+  @keyframes gentleBob {
+    0%, 100% { transform: translateY(0); opacity: 0.55; }
+    50% { transform: translateY(3px); opacity: 1; }
+  }
+  .more-bar {
+    width: 116px;
+    height: 1.5px;
+    background: rgba(241, 237, 228, 0.14);
+    overflow: hidden;
+    border-radius: 2px;
+  }
+  .more-fill {
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: rgba(241, 237, 228, 0.86);
+    transition: width 0.08s linear;
+  }
+  .more-gate.unlocked .more-bar { opacity: 0.25; }
+
+  /* Act II: Lazy-loaded Extended Experimental Studies (same Option A plaster stage!) */
+  .extra-track {
+    display: none;
+    position: relative;
+    height: 510vh;
+    height: 510svh;
+    width: 100%;
+    z-index: 5;
+  }
+  .extra-track.unlocked { display: block; }
+
+  .extra-copy {
+    position: absolute;
+    left: clamp(24px, 4.5vw, 60px);
+    bottom: clamp(44px, 8vh, 88px);
+    max-width: 440px;
+    z-index: 6;
+    pointer-events: none;
+  }
+  .extra-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 430px;
+    max-width: calc(100vw - 48px);
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+    will-change: transform, opacity;
+  }
+  .extra-tag {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(241, 237, 228, 0.42);
+    margin-bottom: 12px;
+  }
+  .extra-sub {
+    margin-top: 10px;
+    font-size: 13px;
+    color: rgba(241, 237, 228, 0.48);
+    letter-spacing: 0.03em;
+  }
+  .irid-word {
+    display: inline-block;
+    background: linear-gradient(108deg, #62f2ff 0%, #f573d0 50%, #ffd77a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    font-weight: 300;
+  }
+
+  /* Quiet closing colophon beneath Act II (only visible once unlocked) */
+  .end-colophon {
+    display: none;
+    position: relative;
+    z-index: 15;
+    padding: 32px clamp(24px, 4.5vw, 60px);
+    background: #060708;
+    border-top: 1px solid rgba(241, 237, 228, 0.09);
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 0.06em;
+    color: rgba(241, 237, 228, 0.46);
+  }
+  .end-colophon.unlocked {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px 28px;
+  }
+  .end-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 20px;
+  }
+  .end-links a {
+    color: rgba(241, 237, 228, 0.56);
+    transition: color 0.25s ease;
+  }
+  .end-links a:hover { color: #fff; }
+
+  @media (max-width: 820px) {
+    .about-bg { object-position: 68% 48%; }
+    .about::before {
+      background: linear-gradient(to bottom, #08090b 0%, rgba(6, 7, 8, 0.64) 22%, rgba(6, 7, 8, 0.84) 100%);
+    }
+    .about-foot {
+      grid-template-columns: 1fr;
+      justify-items: start;
+    }
+    .about-credits { justify-self: start; justify-content: flex-start; }
+    .more-gate { align-items: flex-start; padding-left: 0; }
+    .stage-copy, .extra-copy { right: 24px; bottom: 34px; }
+  }
+  @media (orientation: portrait) {
+    header { padding-top: calc(18px + env(safe-area-inset-top, 0px)); }
+    .stage { min-height: 0; }
+    .stage-copy, .extra-copy { right: 24px; bottom: 22px; bottom: calc(22px + env(safe-area-inset-bottom, 0px)); }
+    .stage-copy h1, .extra-caption h2 { font-size: clamp(23px, 6.1vw, 30px); line-height: 1.16; }
+    .extra-tag { margin-bottom: 8px; }
+    .extra-sub { margin-top: 7px; }
+    #contact { padding: 78px 24px 20px; padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+    .about-main { padding: 12px 0 24px; }
+    .about-foot { row-gap: 10px; }
+    .more-gate { min-height: 44px; min-width: 148px; justify-content: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .more-arrow { animation: none; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#">PixeLuxe Studio</a>
+    <a class="nav-link" href="#contact">Contact</a>
+  </header>
+
+  <canvas id="gl"></canvas>
+  <p id="galleryStatus" role="status" hidden></p>
+
+  <!-- ACT I: Instant-load Core Exhibition (Moon -> Portrait -> Logo) -->
+  <section class="scroll-track" id="track">
+    <div class="stage" id="stage">
+      <div class="stage-copy">
+        <h1>
+          One clear piece of<br>
+          acrylic, calculated to<br>
+          bend light into a
+          <span class="word-drum" id="wordDrum" aria-live="polite">
+            <span class="drum-word" id="dw0">moon.</span>
+            <span class="drum-word" id="dw1">portrait.</span>
+            <span class="drum-word" id="dw2">logo.</span>
+          </span>
+        </h1>
+        <p class="hint" id="hint">Drag to turn · Scroll to switch</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERLUDE BANNER: Full-bleed darkroom band + verified socials + Scroll-for-More lazy gate -->
+  <section class="about" id="contact">
+    <img class="about-bg" src="./darkroom.jpg" loading="lazy" decoding="async" alt="Clear acrylic caustic lens balanced on a slim pin casting the full moon on a dark plaster wall">
+    <div class="about-main">
+      <div class="about-kicker">The Practice</div>
+      <p>We sculpt freeform transparent surfaces using geometric optics. Put a small lamp behind the lens and an image appears in its shadow.</p>
+      <div class="about-contact">
+        <span class="about-contact-label">Inquiries &amp; Commissions</span>
+        <a class="mail" href="mailto:yoel@pixeluxe.cc"><span>yoel@pixeluxe.cc</span><span class="arrow" aria-hidden="true">&#8599;</span></a>
+      </div>
+      <nav class="socials" aria-label="PixeLuxe social profiles">
+        <a class="primary" href="https://www.instagram.com/pixeluxe.cc" target="_blank" rel="noopener noreferrer">Instagram &#8599;</a>
+        <a href="https://www.tiktok.com/@pixeluxe.cc" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://x.com/pixeluxe88" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://www.threads.net/@pixeluxe.cc" target="_blank" rel="noopener noreferrer">Threads</a>
+        <a href="https://www.facebook.com/profile.php?id=61563874203974" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </nav>
+    </div>
+    <footer class="about-foot">
+      <span>PixeLuxe Studio</span>
+      <button type="button" class="more-gate" id="moreGate" aria-label="Scroll further to unlock extended optical studies">
+        <span class="more-gate-row"><span id="moreLabel">Scroll for more</span><span class="more-arrow" aria-hidden="true">&#8595;</span></span>
+        <span class="more-bar"><span class="more-fill" id="moreFill"></span></span>
+      </button>
+      <div class="about-credits">
+        <span>Studio · <a class="credit-link" href="mailto:yoel@pixeluxe.cc">Yoel</a></span>
+        <span>Optical Design · <a class="credit-link" href="mailto:graysonxwu@gmail.com">Grayson Wu</a></span>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ACT II: Lazy-Loaded Extended Studies (Heart Fold -> Dual-Sheet Lock -> Dichroic Film -> Bonsai Pot) -->
+  <section class="extra-track" id="extraTrack" aria-label="Extended optical studies">
+    <div class="stage" id="extraStage">
+      <div class="extra-copy" id="extraCopy">
+        <div class="extra-caption" id="ec0">
+          <div class="extra-tag">04 · Fold Caustic</div>
+          <h2>Freeform acrylic,<br>folded into pure<br>light silk.</h2>
+          <div class="extra-sub">Continuous critical-fold sculpture · Drag to turn</div>
+        </div>
+        <div class="extra-caption" id="ec1">
+          <div class="extra-tag">05 · Dual-Sheet Optical Lock</div>
+          <h2>One sheet scatters<br>light into water<br>ripples.</h2>
+          <div class="extra-sub">Keep scrolling to align the second lens</div>
+        </div>
+        <div class="extra-caption" id="ec2">
+          <div class="extra-tag">05 · Dual-Sheet Optical Lock</div>
+          <h2>A second locks on,<br>revealing the hidden<br>butterfly.</h2>
+          <div class="extra-sub">Two stacked surfaces cancelling out into one image</div>
+        </div>
+        <div class="extra-caption" id="ec3">
+          <div class="extra-tag">06 · Dichroic Film</div>
+          <h2>Thin-film interference,<br>splitting one beam<br>into <span class="irid-word">color.</span></h2>
+          <div class="extra-sub">Drag to shift the iridescent transmission spectrum</div>
+        </div>
+        <div class="extra-caption" id="ec4">
+          <div class="extra-tag">07 · Shadow &amp; Caustic</div>
+          <h2>The pot casts its<br>shadow; its light<br>grows branches.</h2>
+          <div class="extra-sub">Custom silhouette aperture bending light upward</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="end-colophon" id="endColophon">
+    <span>PixeLuxe Studio · Extended Optical Archive</span>
+    <div class="end-links">
+      <a href="https://www.instagram.com/pixeluxe.cc" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.tiktok.com/@pixeluxe.cc" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://x.com/pixeluxe88" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.threads.net/@pixeluxe.cc" target="_blank" rel="noopener noreferrer">Threads</a>
+      <a href="mailto:yoel@pixeluxe.cc">Yoel</a>
+      <a href="mailto:graysonxwu@gmail.com">Grayson Wu</a>
+      <a href="#">Top &#8593;</a>
+    </div>
+  </footer>
+
+<script>
+/* PixeLuxe encrypted optical bundle decoder (RFC 8439 ChaCha20 + keyed tag + RFC 1951 inflate + planar ZigZag inverse) */
+var __PX_VAULT = {};
+window.__pxb = function (slot, b64) { __PX_VAULT[slot] = b64; };
+
+function __pxDecodeBundle(slot) {
+  var b64 = __PX_VAULT[slot];
+  if (!b64) return Promise.reject(new Error("Missing bundle"));
+  delete __PX_VAULT[slot];
+
+  var bin = atob(b64), len = bin.length;
+  var env = new Uint8Array(len);
+  for (var i = 0; i < len; i++) env[i] = bin.charCodeAt(i);
+  if (len < 29 || env[0] !== 80 || env[1] !== 88 || env[2] !== 50 || env[3] !== 33 || env[4] !== 1) {
+    env.fill(0);
+    return Promise.reject(new Error("Invalid bundle header"));
+  }
+  var dv = new DataView(env.buffer);
+  var rawLen = dv.getUint32(5, true);
+  var n0 = dv.getUint32(9, true), n1 = dv.getUint32(13, true), n2 = dv.getUint32(17, true);
+  var ctLen = len - 29;
+  var ct = env.subarray(21, 21 + ctLen);
+  var tag0 = dv.getUint32(len - 8, true), tag1 = dv.getUint32(len - 4, true);
+
+  // Split key assembly (matches pack_release.py)
+  var K = [
+    (0x521E0844 ^ 0x285124D5) >>> 0, (0xA14B3278 ^ 0x72C527CE) >>> 0,
+    (0x1E659340 ^ 0x52F774E3) >>> 0, (0xC30941B7 ^ 0x52BC2C9F) >>> 0,
+    (0x9521B804 ^ 0x731B3CCB) >>> 0, (0x4D83A126 ^ 0x62F21822) >>> 0,
+    (0xE072D419 ^ 0x6D661247) >>> 0, (0x391A6C50 ^ 0x62825622) >>> 0
+  ];
+  function rotl(v, n) { return ((v << n) | (v >>> (32 - n))) >>> 0; }
+  function qr(w, a, b, c, d) {
+    w[a] = (w[a] + w[b]) >>> 0; w[d] = rotl(w[d] ^ w[a], 16);
+    w[c] = (w[c] + w[d]) >>> 0; w[b] = rotl(w[b] ^ w[c], 12);
+    w[a] = (w[a] + w[b]) >>> 0; w[d] = rotl(w[d] ^ w[a], 8);
+    w[c] = (w[c] + w[d]) >>> 0; w[b] = rotl(w[b] ^ w[c], 7);
+  }
+  var st = new Uint32Array(16), wk = new Uint32Array(16), blkBytes = new Uint8Array(64);
+  var blkDv = new DataView(blkBytes.buffer);
+  function ccBlock(ctr) {
+    st[0] = 0x61707865; st[1] = 0x3320646E; st[2] = 0x79622D32; st[3] = 0x6B206574;
+    for (var j = 0; j < 8; j++) st[4 + j] = K[j];
+    st[12] = ctr >>> 0; st[13] = n0; st[14] = n1; st[15] = n2;
+    wk.set(st);
+    for (var r = 0; r < 10; r++) {
+      qr(wk, 0, 4, 8, 12); qr(wk, 1, 5, 9, 13); qr(wk, 2, 6, 10, 14); qr(wk, 3, 7, 11, 15);
+      qr(wk, 0, 5, 10, 15); qr(wk, 1, 6, 11, 12); qr(wk, 2, 7, 8, 13); qr(wk, 3, 4, 9, 14);
+    }
+    for (var m = 0; m < 16; m++) blkDv.setUint32(m * 4, (wk[m] + st[m]) >>> 0, true);
+  }
+
+  // Verify 64-bit keyed integrity tag over header+ciphertext
+  ccBlock(0);
+  var h1 = (blkDv.getUint32(0, true) ^ 0x811C9DC5) >>> 0;
+  var h2 = (blkDv.getUint32(4, true) ^ 0x9E3779B9) >>> 0;
+  var m1 = (blkDv.getUint32(8, true) | 1) >>> 0;
+  var m2 = (blkDv.getUint32(12, true) | 1) >>> 0;
+  for (var t = 0; t < 21 + ctLen; t++) {
+    var bv = env[t];
+    h1 = Math.imul((h1 ^ bv) >>> 0, 0x01000193) >>> 0;
+    h1 = rotl((h1 + m1) >>> 0, 5);
+    h2 = Math.imul((h2 + bv + 1) >>> 0, 0x85EBCA6B) >>> 0;
+    h2 = rotl((h2 ^ m2) >>> 0, 11);
+  }
+  h1 = Math.imul((h1 ^ (h2 >>> 13)) >>> 0, 0xC2B2AE35) >>> 0;
+  h2 = Math.imul((h2 ^ (h1 >>> 15)) >>> 0, 0x27D4EB2D) >>> 0;
+  if (h1 !== tag0 || h2 !== tag1) {
+    env.fill(0); st.fill(0); wk.fill(0); blkBytes.fill(0);
+    return Promise.reject(new Error("Bundle integrity failed"));
+  }
+
+  // ChaCha20 decrypt in place into deflated buffer
+  var deflated = new Uint8Array(ctLen);
+  for (var off = 0, ctr = 1; off < ctLen; off += 64, ctr++) {
+    ccBlock(ctr);
+    var n = Math.min(64, ctLen - off);
+    for (var k = 0; k < n; k++) deflated[off + k] = ct[off + k] ^ blkBytes[k];
+  }
+  env.fill(0); st.fill(0); wk.fill(0); blkBytes.fill(0);
+
+  // Compact RFC 1951 raw-inflate fallback for Safari < 16.4 / WeChat WebView
+  function inflateRawJS(src, expectedLen) {
+    var out = new Uint8Array(expectedLen), op = 0, bp = 0, nBits = 0, bitBuf = 0;
+    function bits(n) {
+      while (nBits < n) { bitBuf |= src[bp++] << nBits; nBits += 8; }
+      var v = bitBuf & ((1 << n) - 1);
+      bitBuf >>>= n; nBits -= n;
+      return v;
+    }
+    function buildTree(lens, num) {
+      var counts = new Int32Array(16), offs = new Int32Array(16), maxB = 0;
+      for (var i = 0; i < num; i++) { var l = lens[i]; if (l) { counts[l]++; if (l > maxB) maxB = l; } }
+      var code = 0, sum = 0;
+      for (var b = 1; b <= 15; b++) { offs[b] = sum; sum += counts[b]; }
+      var syms = new Int32Array(sum);
+      for (var i = 0; i < num; i++) { var l = lens[i]; if (l) syms[offs[l]++] = i; }
+      return { counts: counts, syms: syms, maxB: maxB };
+    }
+    function decSym(t) {
+      var code = 0, first = 0, idx = 0;
+      for (var len = 1; len <= t.maxB; len++) {
+        code |= bits(1);
+        var cnt = t.counts[len];
+        if (code - cnt < first) return t.syms[idx + (code - first)];
+        idx += cnt; first = (first + cnt) << 1; code <<= 1;
+      }
+      throw new Error("Invalid Huffman code");
+    }
+    var lenBase = [3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258];
+    var lenExt  = [0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0];
+    var dstBase = [1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577];
+    var dstExt  = [0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13];
+    var clOrd   = [16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15];
+    var fixLit = null, fixDst = null;
+    while (true) {
+      var bfinal = bits(1), btype = bits(2);
+      if (btype === 0) {
+        nBits = 0; bitBuf = 0;
+        var slen = src[bp] | (src[bp + 1] << 8); bp += 4;
+        out.set(src.subarray(bp, bp + slen), op); bp += slen; op += slen;
+      } else {
+        var lt, dt;
+        if (btype === 1) {
+          if (!fixLit) {
+            var fl = new Uint8Array(288);
+            for (var i = 0; i < 144; i++) fl[i] = 8;
+            for (var i = 144; i < 256; i++) fl[i] = 9;
+            for (var i = 256; i < 280; i++) fl[i] = 7;
+            for (var i = 280; i < 288; i++) fl[i] = 8;
+            fixLit = buildTree(fl, 288);
+            var fd = new Uint8Array(32); fd.fill(5);
+            fixDst = buildTree(fd, 32);
+          }
+          lt = fixLit; dt = fixDst;
+        } else {
+          var hlit = bits(5) + 257, hdist = bits(5) + 1, hclen = bits(4) + 4;
+          var cl = new Uint8Array(19);
+          for (var i = 0; i < hclen; i++) cl[clOrd[i]] = bits(3);
+          var ctT = buildTree(cl, 19);
+          var lens = new Uint8Array(hlit + hdist), p = 0;
+          while (p < hlit + hdist) {
+            var s = decSym(ctT);
+            if (s < 16) lens[p++] = s;
+            else if (s === 16) { var rep = bits(2) + 3, prev = lens[p - 1]; while (rep--) lens[p++] = prev; }
+            else if (s === 17) { var rep = bits(3) + 3; while (rep--) lens[p++] = 0; }
+            else { var rep = bits(7) + 11; while (rep--) lens[p++] = 0; }
+          }
+          lt = buildTree(lens, hlit);
+          dt = buildTree(lens.subarray(hlit), hdist);
+        }
+        while (true) {
+          var sym = decSym(lt);
+          if (sym < 256) out[op++] = sym;
+          else if (sym === 256) break;
+          else {
+            var li = sym - 257, l = lenBase[li] + (lenExt[li] ? bits(lenExt[li]) : 0);
+            var di = decSym(dt), dist = dstBase[di] + (dstExt[di] ? bits(dstExt[di]) : 0);
+            var start = op - dist;
+            for (var k = 0; k < l; k++) out[op++] = out[start + k];
+          }
+        }
+      }
+      if (bfinal) break;
+    }
+    return out;
+  }
+
+  function inflateRaw(bytes, expectedLen) {
+    if (typeof DecompressionStream === "function") {
+      try {
+        var ds = new DecompressionStream("deflate-raw");
+        var w = ds.writable.getWriter();
+        w.write(bytes);
+        w.close();
+        return new Response(ds.readable).arrayBuffer().then(function (ab) {
+          return new Uint8Array(ab);
+        }).catch(function () {
+          return inflateRawJS(bytes, expectedLen);
+        });
+      } catch (_) {}
+    }
+    return Promise.resolve(inflateRawJS(bytes, expectedLen));
+  }
+
+  function decodePlanarU8(src, off, gx, gy, dst, dOff, stride) {
+    for (var y = 0; y < gy; y++) {
+      var row = y * gx;
+      for (var x = 0; x < gx; x++) {
+        var idx = row + x;
+        var a = x ? dst[dOff + (idx - 1) * stride] : 0;
+        var b = y ? dst[dOff + (idx - gx) * stride] : 0;
+        var c = (x && y) ? dst[dOff + (idx - gx - 1) * stride] : 0;
+        dst[dOff + idx * stride] = (src[off + idx] + a + b - c) & 255;
+      }
+    }
+  }
+
+  function decodePlanarZZU16(src, hiOff, loOff, gx, gy, dstU16) {
+    for (var y = 0; y < gy; y++) {
+      var row = y * gx;
+      for (var x = 0; x < gx; x++) {
+        var idx = row + x;
+        var zz = (src[hiOff + idx] << 8) | src[loOff + idx];
+        var diff = (zz >>> 1) ^ -(zz & 1);
+        var a = x ? dstU16[idx - 1] : 0;
+        var b = y ? dstU16[idx - gx] : 0;
+        var c = (x && y) ? dstU16[idx - gx - 1] : 0;
+        dstU16[idx] = (a + b - c + diff) & 65535;
+      }
+    }
+  }
+
+  function u8ToAscii(u8, off, n) {
+    var s = "";
+    for (var i = 0; i < n; i++) s += String.fromCharCode(u8[off + i]);
+    return s;
+  }
+
+  var utf8Dec = typeof TextDecoder === "function" ? new TextDecoder("utf-8") : null;
+  function u8ToUtf8(u8, off, n) {
+    if (utf8Dec) return utf8Dec.decode(u8.subarray(off, off + n));
+    return decodeURIComponent(escape(u8ToAscii(u8, off, n)));
+  }
+
+  return inflateRaw(deflated, rawLen).then(function (pl) {
+    deflated.fill(0);
+    var pdv = new DataView(pl.buffer, pl.byteOffset, pl.byteLength);
+    var count = pdv.getUint16(0, true), pos = 2;
+    var items = [];
+    function nextChunk() {
+      var l = pdv.getUint32(pos, true); pos += 4;
+      var start = pos; pos += l;
+      return [start, l];
+    }
+    for (var e = 0; e < count; e++) {
+      var cMeta = nextChunk(), cSurf = nextChunk(), cMime = nextChunk();
+      var cImg = nextChunk(), cOwn = nextChunk(), cSup = nextChunk();
+      var meta = JSON.parse(u8ToUtf8(pl, cMeta[0], cMeta[1]));
+      var gx = meta.gx, gy = meta.gy, n = gx * gy, h16 = meta.heightBits === 16;
+
+      // Reconstruct raw little-endian surface buffer [sx(u16), sy(u16), z(u8|u16)]
+      var rawSurf = new Uint8Array(n * (h16 ? 6 : 5));
+      var sxU16 = new Uint16Array(n), syU16 = new Uint16Array(n);
+      var sOff = cSurf[0];
+      decodePlanarZZU16(pl, sOff, sOff + n, gx, gy, sxU16); sOff += 2 * n;
+      decodePlanarZZU16(pl, sOff, sOff + n, gx, gy, syU16); sOff += 2 * n;
+      var rdv = new DataView(rawSurf.buffer);
+      for (var i = 0; i < n; i++) {
+        rdv.setUint16(i * 2, sxU16[i], true);
+        rdv.setUint16((n + i) * 2, syU16[i], true);
+      }
+      sxU16.fill(0); syU16.fill(0);
+      if (h16) {
+        var zU16 = new Uint16Array(n);
+        decodePlanarZZU16(pl, sOff, sOff + n, gx, gy, zU16);
+        for (var i = 0; i < n; i++) rdv.setUint16((2 * n + i) * 2, zU16[i], true);
+        zU16.fill(0);
+      } else {
+        decodePlanarU8(pl, sOff, gx, gy, rawSurf, n * 4, 1);
+      }
+      meta._raw = rawSurf;
+
+      if (cImg[1] > 0) {
+        var mime = u8ToAscii(pl, cMime[0], cMime[1]);
+        var imgCopy = pl.slice(cImg[0], cImg[0] + cImg[1]);
+        meta._imgBlob = new Blob([imgCopy], { type: mime });
+      }
+      if (cOwn[1] > 0) {
+        var ow = new Uint8Array(n * 2);
+        decodePlanarU8(pl, cOwn[0], gx, gy, ow, 0, 2);
+        decodePlanarU8(pl, cOwn[0] + n, gx, gy, ow, 1, 2);
+        meta._owners = ow;
+      }
+      if (cSup[1] > 0) {
+        var side = meta.side, sn = side * side;
+        var sup = new Uint8Array(sn * 4);
+        for (var p = 0; p < 4; p++) {
+          decodePlanarU8(pl, cSup[0] + p * sn, side, side, sup, p, 4);
+        }
+        meta._support = sup;
+      }
+      meta.wipe = function () {
+        if (this._raw) { this._raw.fill(0); this._raw = null; }
+        if (this._owners) { this._owners.fill(0); this._owners = null; }
+        if (this._support) { this._support.fill(0); this._support = null; }
+        this._imgBlob = null;
+      };
+      items.push(meta);
+    }
+    pl.fill(0);
+    return items;
+  });
+}
+</script>
+<script src="./lenses-data.js"></script>
+<script>
+(function () {
+  var canvas = document.getElementById("gl");
+  var track  = document.getElementById("track");
+  var stage  = document.getElementById("stage");
+  var contactEl = document.getElementById("contact");
+  var extraTrack = document.getElementById("extraTrack");
+  var extraStage = document.getElementById("extraStage");
+  var endColophon = document.getElementById("endColophon");
+  var moreGate = document.getElementById("moreGate");
+  var moreLabel = document.getElementById("moreLabel");
+  var moreFill = document.getElementById("moreFill");
+  var hint   = document.getElementById("hint");
+  var dWords = [document.getElementById("dw0"), document.getElementById("dw1"), document.getElementById("dw2")];
+  var extraCaps = [
+    document.getElementById("ec0"),
+    document.getElementById("ec1"),
+    document.getElementById("ec2"),
+    document.getElementById("ec3"),
+    document.getElementById("ec4")
+  ];
+
+  var glOpts = { antialias: true, alpha: false, depth: true, stencil: false, preserveDrawingBuffer: false, powerPreference: "high-performance" };
+  var gl = canvas.getContext("webgl", glOpts) || canvas.getContext("experimental-webgl", glOpts);
+  var statusEl = document.getElementById("galleryStatus");
+  function showStatus(message, unavailable) {
+    statusEl.textContent = message;
+    statusEl.hidden = !message;
+    document.body.classList.toggle("gallery-unavailable", !!unavailable);
+  }
+  if (!gl) {
+    showStatus("The interactive lenses need WebGL. Scroll down to see the studio and contact details.", true);
+    return;
+  }
+  var qa = location.search.indexOf("qa=1") >= 0 || location.hash === "#__qa";
+  var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var generation = 0, frameId = 0, maxPointSize = 1;
+  var restoreExtra = false;
+
+  function loadImg(d) {
+    var blob = d._imgBlob;
+    if (!blob && !d.i) return Promise.resolve(null);
+    return new Promise(function (resolve, reject) {
+      var im = new Image(), url;
+      function release() {
+        if (url) { URL.revokeObjectURL(url); url = null; }
+      }
+      function readDataURI() {
+        im.onerror = function () { reject(new Error("Cannot display image for " + d.k)); };
+        if (d.i && /^data:image\//i.test(d.i)) { im.src = d.i; return; }
+        if (!blob) { im.onerror(); return; }
+        var reader = new FileReader();
+        reader.onload = function () { im.src = reader.result; };
+        reader.onerror = function () { reject(reader.error); };
+        reader.readAsDataURL(blob);
+      }
+      im.onload = function () { release(); resolve(im); };
+      im.onerror = function () { release(); readDataURI(); };
+      if (blob && window.URL && URL.createObjectURL) {
+        try { url = URL.createObjectURL(blob); im.src = url; return; } catch (_) { release(); }
+      }
+      readDataURI();
+    });
+  }
+
+  function fetchBundleScript(file) {
+    return new Promise(function (resolve, reject) {
+      var script = document.createElement("script");
+      script.onload = function () { script.remove(); resolve(); };
+      script.onerror = function () { script.remove(); reject(new Error("Cannot load " + file)); };
+      script.src = file;
+      document.body.appendChild(script);
+    });
+  }
+
+  function compileProgram(vsSrc, fsSrc) {
+    function mk(type, src) {
+      var s = gl.createShader(type);
+      gl.shaderSource(s, src);
+      gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
+        throw new Error(gl.getShaderInfoLog(s));
+      }
+      return s;
+    }
+    var p = gl.createProgram();
+    gl.attachShader(p, mk(gl.VERTEX_SHADER, vsSrc));
+    gl.attachShader(p, mk(gl.FRAGMENT_SHADER, fsSrc));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) {
+      throw new Error(gl.getProgramInfoLog(p));
+    }
+    var attrs = {};
+    var nA = gl.getProgramParameter(p, gl.ACTIVE_ATTRIBUTES);
+    for (var i = 0; i < nA; i++) {
+      var ai = gl.getActiveAttrib(p, i);
+      attrs[ai.name] = gl.getAttribLocation(p, ai.name);
+    }
+    var u = {};
+    var nU = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS);
+    for (var j = 0; j < nU; j++) {
+      var ui = gl.getActiveUniform(p, j);
+      u[ui.name] = gl.getUniformLocation(p, ui.name);
+    }
+    return { p: p, attrs: attrs, u: u };
+  }
+
+  function makeTex2D(w, h, data) {
+    var tx = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, tx);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    if (data && data.tagName === "IMG") {
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, data);
+    } else {
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, data || null);
+    }
+    gl.bindTexture(gl.TEXTURE_2D, null);
+    return tx;
+  }
+
+  function stadiumPerimeter(halfSeg, capR, count) {
+    var pts = [];
+    if (halfSeg < 1e-6) {
+      for (var i = 0; i < count; i++) {
+        var ang = (i / count) * Math.PI * 2.0;
+        var ca = Math.cos(ang), sa = Math.sin(ang);
+        pts.push([capR * ca, capR * sa, ca, sa]);
+      }
+      return pts;
+    }
+    var Larc = Math.PI * capR;
+    var Lst  = 2.0 * halfSeg;
+    var Ltot = 2.0 * Larc + 2.0 * Lst;
+    for (var k = 0; k < count; k++) {
+      var s = (k / count) * Ltot;
+      var px, py, nx, ny;
+      if (s < Larc * 0.5) {
+        var a0 = (s / (Larc * 0.5)) * (Math.PI * 0.5);
+        px = halfSeg + capR * Math.cos(a0); py = capR * Math.sin(a0);
+        nx = Math.cos(a0); ny = Math.sin(a0);
+      } else if (s < Larc * 0.5 + Lst) {
+        var t0 = (s - Larc * 0.5) / Math.max(Lst, 1e-9);
+        px = halfSeg - t0 * Lst; py = capR;
+        nx = 0.0; ny = 1.0;
+      } else if (s < Larc * 1.5 + Lst) {
+        var a1 = Math.PI * 0.5 + ((s - (Larc * 0.5 + Lst)) / Larc) * Math.PI;
+        px = -halfSeg + capR * Math.cos(a1); py = capR * Math.sin(a1);
+        nx = Math.cos(a1); ny = Math.sin(a1);
+      } else if (s < Larc * 1.5 + 2.0 * Lst) {
+        var t1 = (s - (Larc * 1.5 + Lst)) / Math.max(Lst, 1e-9);
+        px = -halfSeg + t1 * Lst; py = -capR;
+        nx = 0.0; ny = -1.0;
+      } else {
+        var a2 = -Math.PI * 0.5 + ((s - (Larc * 1.5 + 2.0 * Lst)) / (Larc * 0.5)) * (Math.PI * 0.5);
+        px = halfSeg + capR * Math.cos(a2); py = capR * Math.sin(a2);
+        nx = Math.cos(a2); ny = Math.sin(a2);
+      }
+      pts.push([px, py, nx, ny]);
+    }
+    return pts;
+  }
+
+  function contourPerimeter(ct, scale) {
+    var n = ct.length;
+    var pts = [];
+    // Compute signed area to guarantee outward-pointing normals regardless of winding
+    var area2 = 0.0;
+    for (var j = 0; j < n; j++) {
+      var pA = ct[j], pB = ct[(j + 1) % n];
+      area2 += pA[0] * pB[1] - pB[0] * pA[1];
+    }
+    var sign = area2 >= 0 ? 1.0 : -1.0;
+    for (var i = 0; i < n; i++) {
+      var prev = ct[(i + n - 1) % n];
+      var curr = ct[i];
+      var next = ct[(i + 1) % n];
+      var tx = next[0] - prev[0], ty = next[1] - prev[1];
+      var len = Math.hypot(tx, ty) || 1.0;
+      var nx = (ty / len) * sign, ny = (-tx / len) * sign;
+      pts.push([curr[0] * scale, curr[1] * scale, nx, ny]);
+    }
+    return pts;
+  }
+
+  // Seamless 256x256 POT tactile gypsum plaster wall texture
+  function makeGalleryWallTex() {
+    var S = 256, N = S * S;
+    function hash2(x, y, seed) {
+      var h = Math.imul(x, 374761393) + Math.imul(y, 668265263) + Math.imul(seed, 1442695041);
+      h = Math.imul(h ^ (h >>> 13), 1274126177);
+      return ((h ^ (h >>> 16)) >>> 0) / 4294967295.0;
+    }
+    function smoothTileNoise(u, v, freqX, freqY, seed) {
+      var fx = u * freqX, fy = v * freqY;
+      var ix = Math.floor(fx), iy = Math.floor(fy);
+      var tx = fx - ix, ty = fy - iy;
+      tx = tx * tx * (3.0 - 2.0 * tx);
+      ty = ty * ty * (3.0 - 2.0 * ty);
+      var x0 = ((ix % freqX) + freqX) % freqX, x1 = (x0 + 1) % freqX;
+      var y0 = ((iy % freqY) + freqY) % freqY, y1 = (y0 + 1) % freqY;
+      var v00 = hash2(x0, y0, seed), v10 = hash2(x1, y0, seed);
+      var v01 = hash2(x0, y1, seed), v11 = hash2(x1, y1, seed);
+      return (1 - ty) * ((1 - tx) * v00 + tx * v10) + ty * ((1 - tx) * v01 + tx * v11);
+    }
+    var height = new Float32Array(N), mottle = new Float32Array(N), grain = new Float32Array(N);
+    for (var y = 0; y < S; y++) {
+      var v = y / S;
+      for (var x = 0; x < S; x++) {
+        var u = x / S;
+        var c1 = smoothTileNoise(u, v, 4, 4, 11);
+        var c2 = smoothTileNoise(u, v, 8, 10, 23);
+        var c3 = smoothTileNoise(u, v, 16, 20, 37);
+        var trowel = smoothTileNoise(u, v, 6, 18, 53);
+        mottle[y * S + x] = c1 * 0.44 + c2 * 0.28 + c3 * 0.14 + trowel * 0.14;
+        var f1 = smoothTileNoise(u, v, 24, 24, 71);
+        var f2 = smoothTileNoise(u, v, 48, 48, 97);
+        var pore = hash2(x, y, 131);
+        var pit = pore < 0.042 ? -0.24 * (0.042 - pore) / 0.042 : 0.0;
+        height[y * S + x] = c2 * 0.26 + trowel * 0.26 + f1 * 0.27 + f2 * 0.21 + pit;
+        grain[y * S + x]  = f2 * 0.56 + pore * 0.44;
+      }
+    }
+    var rgba = new Uint8Array(N * 4);
+    for (var y2 = 0; y2 < S; y2++) {
+      var ym = (y2 + S - 1) % S, yp = (y2 + 1) % S;
+      for (var x2 = 0; x2 < S; x2++) {
+        var xm = (x2 + S - 1) % S, xp = (x2 + 1) % S;
+        var k = y2 * S + x2;
+        var dx = (height[y2 * S + xp] - height[y2 * S + xm]) * 2.05;
+        var dy = (height[yp * S + x2] - height[ym * S + x2]) * 2.05;
+        rgba[k * 4]     = Math.max(0, Math.min(255, Math.round(mottle[k] * 255)));
+        rgba[k * 4 + 1] = Math.max(0, Math.min(255, Math.round((0.5 + Math.max(-0.5, Math.min(0.5, dx))) * 255)));
+        rgba[k * 4 + 2] = Math.max(0, Math.min(255, Math.round((0.5 + Math.max(-0.5, Math.min(0.5, dy))) * 255)));
+        rgba[k * 4 + 3] = Math.max(0, Math.min(255, Math.round(grain[k] * 255)));
+      }
+    }
+    var tx = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, tx);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, S, S, 0, gl.RGBA, gl.UNSIGNED_BYTE, rgba);
+    gl.bindTexture(gl.TEXTURE_2D, null);
+    return tx;
+  }
+  var wallTex, causticTex, causticFbo, quadBuf;
+  var isMobile = Math.min(window.innerWidth, window.innerHeight) < 760;
+  var CAUSTIC_RES = isMobile ? 512 : 1024;
+
+  var causticVS = [
+    "precision highp float;",
+    "attribute vec3 aPos;",
+    "attribute vec2 aSlope;",
+    "attribute vec4 aDslope;",
+    "attribute vec3 aHome;",
+    "attribute float aMult;",
+    "uniform vec2 uTilt;",
+    "uniform float uSlideNdc;",
+    "uniform float uHalfSegM;",
+    "uniform float uCapRM;",
+    "uniform float uFocalZ;",
+    "uniform float uShapeType;",
+    "uniform float uBlendWeight;",
+    "varying vec2 vSrcUv;",
+    "varying float vFluxGain;",
+    "varying float vRimFade;",
+    "varying float vPhase;",
+    "",
+    "vec3 rotTilt(vec3 v, float cy, float sy, float cx, float sx){",
+    "  vec3 a = vec3(v.x, cx * v.y - sx * v.z, sx * v.y + cx * v.z);",
+    "  return vec3(cy * a.x + sy * a.z, a.y, -sy * a.x + cy * a.z);",
+    "}",
+    "",
+    "vec2 trace2Surf(vec3 pLoc, vec2 sl, float cy, float sy, float cx, float sx, float flipped, vec3 nFlatW, vec3 d1Flat, out float valid){",
+    "  vec3 I = vec3(0.0, 0.0, -1.0);",
+    "  vec3 nCurveLoc = normalize(vec3(sl.x, sl.y, -1.0));",
+    "  vec3 nCurveW   = rotTilt(nCurveLoc, cy, sy, cx, sx);",
+    "  vec3 pCurveW   = rotTilt(pLoc, cy, sy, cx, sx);",
+    "",
+    "  if (flipped < 0.5) {",
+    "    vec3 nOpp = -nCurveW;",
+    "    float eta2 = 1.49;",
+    "    float cos2 = -dot(d1Flat, nOpp);",
+    "    float k2 = 1.0 - eta2 * eta2 * (1.0 - cos2 * cos2);",
+    "    valid = step(0.002, k2);",
+    "    vec3 d2 = eta2 * d1Flat + (eta2 * cos2 - sqrt(max(k2, 0.0))) * nOpp;",
+    "    float t = (uFocalZ - pCurveW.z) / min(d2.z, -0.10);",
+    "    return pCurveW.xy + d2.xy * t;",
+    "  } else {",
+    "    vec3 nIn1 = nCurveW;",
+    "    float eta1 = 1.0 / 1.49;",
+    "    float cos1 = max(-dot(I, nIn1), 0.05);",
+    "    float k1 = 1.0 - eta1 * eta1 * (1.0 - cos1 * cos1);",
+    "    vec3 d1 = normalize(eta1 * I + (eta1 * cos1 - sqrt(max(k1, 0.0))) * nIn1);",
+    "    vec3 pFlatW = rotTilt(vec3(pLoc.xy, 0.0), cy, sy, cx, sx);",
+    "    float tSlab = dot(pFlatW - pCurveW, nFlatW) / min(dot(d1, nFlatW), -0.15);",
+    "    vec3 pExitW = pCurveW + d1 * max(tSlab, 0.0);",
+    "    vec3 nOpp2 = -nFlatW;",
+    "    float eta2 = 1.49;",
+    "    float cos2 = -dot(d1, nOpp2);",
+    "    float k2 = 1.0 - eta2 * eta2 * (1.0 - cos2 * cos2);",
+    "    valid = step(0.002, k2);",
+    "    vec3 d2 = eta2 * d1 + (eta2 * cos2 - sqrt(max(k2, 0.0))) * nOpp2;",
+    "    float t = (uFocalZ - pExitW.z) / min(d2.z, -0.10);",
+    "    return pExitW.xy + d2.xy * t;",
+    "  }",
+    "}",
+    "",
+    "void main(){",
+    "  float cy = cos(uTilt.x), sy = sin(uTilt.x);",
+    "  float cx = cos(uTilt.y), sx = sin(uTilt.y);",
+    "  vec3 I = vec3(0.0, 0.0, -1.0);",
+    "  vec3 nFlatW = rotTilt(vec3(0.0, 0.0, 1.0), cy, sy, cx, sx);",
+    "  float cosFlat = -dot(I, nFlatW);",
+    "  float flipped = step(cosFlat, 0.0);",
+    "  float edgeOnAtten = smoothstep(0.08, 0.26, abs(cosFlat));",
+    "",
+    "  float eta1 = 1.0 / 1.49;",
+    "  float cos1 = max(abs(cosFlat), 0.05);",
+    "  vec3 nFlatIn = (flipped < 0.5) ? nFlatW : -nFlatW;",
+    "  float k1 = 1.0 - eta1 * eta1 * (1.0 - cos1 * cos1);",
+    "  vec3 d1Flat = normalize(eta1 * I + (eta1 * cos1 - sqrt(max(k1, 0.0))) * nFlatIn);",
+    "",
+    "  float ok0, okX, okY;",
+    "  vec2 h0 = trace2Surf(aPos, aSlope, cy, sy, cx, sx, flipped, nFlatW, d1Flat, ok0);",
+    "  float eps = 0.0052;",
+    "  vec2 hx = trace2Surf(aPos + vec3(eps, 0.0, 0.0), aSlope + eps * aDslope.xy, cy, sy, cx, sx, flipped, nFlatW, d1Flat, okX);",
+    "  vec2 hy = trace2Surf(aPos + vec3(0.0, eps, 0.0), aSlope + eps * aDslope.zw, cy, sy, cx, sx, flipped, nFlatW, d1Flat, okY);",
+    "  vec2 jx = (hx - h0) / eps;",
+    "  vec2 jy = (hy - h0) / eps;",
+    "  float detTilt = abs(jx.x * jy.y - jx.y * jy.x);",
+    "  float det0 = aHome.z;",
+    "",
+    "  vec3 pEntW = rotTilt(aPos, cy, sy, cx, sx);",
+    "  vec2 entNdc = pEntW.xy * (0.715 / 0.498) + vec2(0.0, uSlideNdc);",
+    "  float spotIllum = 1.0 - smoothstep(0.74, 1.04, length(entNdc));",
+    "",
+    "  float reg = 0.085;",
+    "  float ratio = cos1 * (det0 + reg) / (detTilt + reg);",
+    "  vFluxGain = ok0 * edgeOnAtten * spotIllum * min(ratio, 2.50) * uBlendWeight * aMult;",
+    "  vSrcUv = vec2(0.5 + aHome.x * 0.996, 0.5 - aHome.y * 0.996);",
+    "",
+    "  // Dichroic thin-film phase driven by local surface normal slope + ray angle + lens tilt",
+    "  float slMag = length(aSlope);",
+    "  vPhase = clamp(0.16 + slMag * 1.35 + (aPos.x * 0.58 - aPos.y * 0.48) + uTilt.x * 0.48 - uTilt.y * 0.40, 0.05, 0.95);",
+    "",
+    "  if (uShapeType > 1.5) {",
+    "    vRimFade = 1.0;",
+    "  } else {",
+    "    float cxCl = clamp(aPos.x, -uHalfSegM, uHalfSegM);",
+    "    float sdPerim = length(vec2(aPos.x - cxCl, aPos.y)) - uCapRM;",
+    "    vRimFade = smoothstep(0.002, -0.004, sdPerim);",
+    "  }",
+    "",
+    "  vec2 ndc = h0 * (0.715 / 0.498) + vec2(0.0, uSlideNdc);",
+    "  gl_Position = vec4(ndc, 0.0, 1.0);",
+    "}"
+  ].join("\n");
+
+  var causticFS = [
+    "precision highp float;",
+    "uniform sampler2D uCausticSrc;",
+    "varying vec2 vSrcUv;",
+    "varying float vFluxGain;",
+    "varying float vRimFade;",
+    "varying float vPhase;",
+    "void main(){",
+    "  float lum = texture2D(uCausticSrc, clamp(vSrcUv, 0.002, 0.998)).r;",
+    "  float outV = lum * vFluxGain * vRimFade * 0.34;",
+    "  gl_FragColor = vec4(outV, 0.0, outV * vPhase, 1.0);",
+    "}"
+  ].join("\n");
+  var causticProg, foldCoverageProg, foldCausticProg, shadowProg, photon4Prog, bgProg, lensProg;
+
+  var foldCoverageVS = "attribute vec3 aHome; void main(){ gl_Position = vec4(aHome.xy * (0.715 / 0.498), 0.0, 1.0); }";
+  var foldCoverageFS = "precision highp float; void main(){ gl_FragColor = vec4(1.0 / 255.0, 0.0, 0.0, 0.0); }";
+  var foldCausticFS = [
+    "precision highp float;",
+    "uniform sampler2D uCausticSrc;",
+    "uniform sampler2D uHomeCoverage;",
+    "varying vec2 vSrcUv;",
+    "varying float vFluxGain;",
+    "void main(){",
+    "  vec2 homeUV = 0.5 + (vSrcUv - 0.5) * vec2(1.0,-1.0) * (0.715 / (2.0 * 0.498 * 0.996));",
+    "  float sheets = max(1.0, floor(texture2D(uHomeCoverage, homeUV).r * 255.0 + 0.5));",
+    "  float lum = texture2D(uCausticSrc, vSrcUv).r * vFluxGain * (0.34 * 255.0) / sheets;",
+    "  float whole = floor(lum);",
+    "  gl_FragColor = vec4(whole / 255.0, 0.0, (lum - whole) / 16.0, 1.0);",
+    "}"
+  ].join("\n");
+
+  function buildFoldCoverage(vertexBuffer, indexBuffer, count) {
+    var tex = makeTex2D(CAUSTIC_RES, CAUSTIC_RES, null);
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.bindTexture(gl.TEXTURE_2D, null);
+    var fbo = gl.createFramebuffer();
+    gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+    gl.viewport(0, 0, CAUSTIC_RES, CAUSTIC_RES);
+    gl.disable(gl.DEPTH_TEST);
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ONE, gl.ONE);
+    gl.colorMask(true, true, true, true);
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.useProgram(foldCoverageProg.p);
+    gl.bindBuffer(gl.ARRAY_BUFFER, vertexBuffer);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, indexBuffer);
+    bindAttr(foldCoverageProg.attrs.aHome, 3, 13 * 4, 36);
+    gl.drawElements(gl.TRIANGLES, count, gl.UNSIGNED_SHORT, 0);
+    unbindAttrs(foldCoverageProg.attrs);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    gl.deleteFramebuffer(fbo);
+    return tex;
+  }
+
+  var shadowVS = [
+    "precision highp float;",
+    "attribute vec3 aPos;",
+    "uniform vec2 uTilt;",
+    "uniform float uSlideNdc;",
+    "uniform float uZShift;",
+    "vec3 rotTilt(vec3 v, float cy, float sy, float cx, float sx){",
+    "  vec3 a = vec3(v.x, cx * v.y - sx * v.z, sx * v.y + cx * v.z);",
+    "  return vec3(cy * a.x + sy * a.z, a.y, -sy * a.x + cy * a.z);",
+    "}",
+    "void main(){",
+    "  vec3 p = rotTilt(aPos + vec3(0.0, 0.0, uZShift), cos(uTilt.x), sin(uTilt.x), cos(uTilt.y), sin(uTilt.y));",
+    "  gl_Position = vec4(p.xy * 0.715 + vec2(0.0, uSlideNdc), 0.0, 1.0);",
+    "}"
+  ].join("\n");
+  var shadowFS = "precision highp float;\nvoid main(){ gl_FragColor = vec4(0.0, 1.0, 0.0, 1.0); }";
+
+  // All positions use the solved stack's disc-diameter coordinates.
+  var photon4VS = `
+precision highp float;
+attribute vec2 aRayXY;
+uniform sampler2D uStack;
+uniform vec2 uGrids, uSlopeScale, uEntry, uHeightM, uHeightD, uTilt;
+uniform float uTile, uNominalScale, uTargetSide, uSlideNdc, uDaughterRelY;
+uniform float uHasDaughter, uSheetId, uPointSz, uPhotonEnergy, uReceiverSize;
+varying float vEnergy, vRound;
+varying vec2 vHitPx;
+const float n = 1.49;
+const float wall = -3.0;
+const float scaleXY = 0.715 / 0.498;
+
+vec3 rotateSheet(vec3 v, vec2 cs, vec2 sn) {
+  vec3 a = vec3(v.x, cs.y*v.y-sn.y*v.z, sn.y*v.y+cs.y*v.z);
+  return vec3(cs.x*a.x+sn.x*a.z, a.y, -sn.x*a.x+cs.x*a.z);
+}
+vec3 unrotateSheet(vec3 v, vec2 cs, vec2 sn) {
+  vec3 a = vec3(cs.x*v.x-sn.x*v.z, v.y, sn.x*v.x+cs.x*v.z);
+  return vec3(a.x, cs.y*a.y+sn.y*a.z, -sn.y*a.y+cs.y*a.z);
+}
+vec4 texel(vec2 ij, vec2 tile) {
+  return texture2D(uStack, (ij + 0.5 + tile*uTile) / (vec2(2.0,4.0)*uTile));
+}
+vec2 pair16(vec4 c) {
+  return (256.0*c.rb+c.ga)*255.0;
+}
+vec4 gridCorners(vec2 xy, float side, out vec2 f) {
+  vec2 g = clamp(xy+0.5, 0.0, 1.0)*(side-1.0);
+  vec2 a = floor(g);
+  f = g-a;
+  return vec4(a,min(a+1.0,vec2(side-1.0)));
+}
+vec4 bilinear(vec4 c, vec2 f, vec2 tile) {
+  // Decode is affine in the four UNORM8 channels, so the two sums commute.
+  return mix(mix(texel(c.xy,tile),texel(c.zy,tile),f.x),
+             mix(texel(c.xw,tile),texel(c.zw,tile),f.x),f.y);
+}
+vec2 slopes(vec4 c, vec2 f, vec2 tile, float limit) {
+  return (pair16(bilinear(c,f,tile))-32768.0)*(limit/32767.0);
+}
+float heightAt(vec2 xy, float sheet) {
+  vec2 f;
+  vec4 c=gridCorners(xy,mix(uGrids.x,uGrids.y,sheet),f);
+  vec2 limits=mix(uHeightM,uHeightD,sheet);
+  return mix(limits.x,limits.y,pair16(bilinear(c,f,vec2(1.0,sheet))).x/65535.0);
+}
+vec2 siteXY(vec4 data) {
+  return (floor(data.ba*255.0+0.5)+0.5)/uTargetSide-0.5;
+}
+float chartScore(vec2 ij, vec2 site, vec3 p) {
+  vec4 bytes=texel(ij,vec2(1.0,2.0));
+  float support=dot(bytes.rgb,vec3(65536.0,256.0,1.0))*(255.0/16777215.0)*0.125;
+  vec2 d=site-p.xy;
+  float d2=dot(d,d), dz=p.z-wall;
+  return support-d2/(sqrt(dz*dz+d2)+dz);
+}
+void checkChart(vec2 ij, vec3 p, inout float score, inout vec2 winner) {
+  vec2 site=siteXY(texel(ij,vec2(1.0,1.0)));
+  float s=chartScore(ij,site,p);
+  if (s>score) { score=s; winner=site; }
+}
+vec3 normalAt(vec3 p, float sheet) {
+  vec2 f;
+  vec4 c=gridCorners(p.xy,mix(uGrids.x,uGrids.y,sheet),f);
+  if (sheet<0.5) return normalize(vec3(-slopes(c,f,vec2(0.0),uSlopeScale.x),1.0));
+  // The hard GJE envelope has discontinuous normals at support boundaries.
+  // Recover the continuous design incident field from the packed Snell normals,
+  // then evaluate the winning Cartesian oval's normal at the actual hit.
+  vec2 site=siteXY(texel(c.xy,vec2(1.0,1.0)));
+  float score=chartScore(c.xy,site,p);
+  checkChart(c.zy,p,score,site);
+  checkChart(c.xw,p,score,site);
+  checkChart(c.zw,p,score,site);
+  vec2 dxy=slopes(c,f,vec2(0.0,2.0),uNominalScale);
+  vec3 designIn=vec3(dxy,-sqrt(max(0.0,1.0-dot(dxy,dxy))));
+  vec3 designOut=normalize(vec3(site,wall)-p);
+  return normalize(designOut-n*designIn);
+}
+vec3 transmit(vec3 incoming, vec3 normal, float n1, float n2, inout float flux) {
+  float ci=-dot(incoming,normal), eta=n1/n2;
+  float k=1.0-eta*eta*(1.0-ci*ci);
+  if (k<=0.0 || ci<=0.0) { flux=0.0; return incoming; }
+  float ct=sqrt(k);
+  float rs=(n1*ci-n2*ct)/(n1*ci+n2*ct);
+  float rp=(n1*ct-n2*ci)/(n1*ct+n2*ci);
+  flux*=1.0-0.5*(rs*rs+rp*rp);
+  return normalize(eta*incoming+(eta*ci-ct)*normal);
+}
+vec3 atPlane(vec3 p, vec3 d, float z) {
+  float dz=(d.z<0.0 ? -1.0 : 1.0)*max(abs(d.z),1.e-6);
+  return p+d*((z-p.z)/dz);
+}
+vec3 atCurve(vec3 p, vec3 d, float sheet) {
+  vec3 hit=p;
+  for (int i=0;i<4;i++) hit=atPlane(p,d,heightAt(hit.xy,sheet));
+  return hit;
+}
+bool insideDisc(vec2 xy) { return dot(xy,xy)<=0.25; }
+vec3 firstFace(vec3 p, vec3 d, float id, bool forward) {
+  if (forward) return atPlane(p,d,mix(uEntry.x,uEntry.y,id));
+  return atCurve(p,d,id);
+}
+void throughSheet(inout vec3 p, inout vec3 d, float id, bool forward, inout float flux) {
+  vec3 nFlat=vec3(0.0,0.0,1.0);
+  if (forward) {
+    d=transmit(d,nFlat,1.0,n,flux);
+    p=atCurve(p,d,id);
+    if (!insideDisc(p.xy)) { flux=0.0; return; }
+    d=transmit(d,normalAt(p,id),n,1.0,flux);
+  } else {
+    d=transmit(d,-normalAt(p,id),1.0,n,flux);
+    p=atPlane(p,d,mix(uEntry.x,uEntry.y,id));
+    if (!insideDisc(p.xy)) { flux=0.0; return; }
+    d=transmit(d,-nFlat,n,1.0,flux);
+  }
+}
+void main() {
+  gl_PointSize=uPointSz;
+  gl_Position=vec4(3.0,3.0,0.0,1.0);
+  vEnergy=0.0;
+  vHitPx=vec2(0.0);
+  vRound=fract(dot(aRayXY,vec2(754.87767,569.84029)));
+  vec2 cs=cos(uTilt), sn=sin(uTilt);
+  vec3 d=unrotateSheet(vec3(0.0,0.0,-1.0),cs,sn);
+  bool forward=d.z<0.0;
+  if (abs(d.z)<0.025) return;
+  float id=uSheetId, other=1.0-id;
+  vec3 sep=unrotateSheet(vec3(0.0,uDaughterRelY,0.0),cs,sn);
+  vec3 toOther=(id-other)*sep;
+  float entry=mix(uEntry.x,uEntry.y,id);
+  vec3 p=vec3(aRayXY,forward ? entry : heightAt(aRayXY,id));
+  bool upstream=forward ? id<0.5 : id>0.5;
+  if (uHasDaughter>0.5 && !upstream &&
+      insideDisc(firstFace(p+toOther,d,other,forward).xy)) return;
+  vec3 ent=rotateSheet(p+id*sep,cs,sn);
+  float illumination=1.0-smoothstep(0.74,1.04,length(ent.xy*scaleXY+vec2(0.0,uSlideNdc)));
+  float flux=abs(d.z)*illumination;
+  if (!forward) {
+    vec3 surfN=normalAt(p,id);
+    flux=abs(dot(d,surfN)/surfN.z)*illumination;
+  }
+  throughSheet(p,d,id,forward,flux);
+  p+=id*sep;
+  if (uHasDaughter>0.5 && upstream && flux>0.0) {
+    vec3 hit=firstFace(p-other*sep,d,other,forward);
+    if (insideDisc(hit.xy)) {
+      throughSheet(hit,d,other,forward,flux);
+      p=hit+other*sep;
+    }
+  }
+  vec3 pos=rotateSheet(p,cs,sn), dir=rotateSheet(d,cs,sn);
+  if (flux<=0.0 || dir.z>=0.0) return;
+  vec2 wallXY=atPlane(pos,dir,wall).xy;
+  vEnergy=flux*uPhotonEnergy;
+  vec2 ndc=wallXY*scaleXY+vec2(0.0,uSlideNdc);
+  vHitPx=(0.5*ndc+0.5)*uReceiverSize;
+  gl_Position=vec4(ndc,0.0,1.0);
+}`;
+  var photon4FS = `
+precision highp float;
+varying float vEnergy, vRound;
+varying vec2 vHitPx;
+uniform float uPitch, uCellFilter;
+vec2 tentCDF(vec2 x) {
+  vec2 tail=max(1.0-abs(x),0.0);
+  return 0.5+sign(x)*(0.5-0.5*tail*tail);
+}
+void main() {
+  vec2 w=max(vec2(0.0),1.0-2.0*abs(gl_PointCoord-0.5));
+  float energy=vEnergy*w.x*w.y;
+  if (uCellFilter>0.0) {
+    // Exact integral of a unit-height site tent over the receiver pixel.
+    // Its lattice translates sum to one for every fractional pixel phase.
+    vec2 dx=gl_FragCoord.xy-vHitPx;
+    vec2 point=max(vec2(0.0),1.0-abs(dx)/uPitch);
+    vec2 area=uPitch*(tentCDF((dx+0.5)/uPitch)-tentCDF((dx-0.5)/uPitch));
+    w=mix(point,area,uCellFilter);
+    energy=vEnergy*w.x*w.y;
+    // Unbiased R8 additive deposition, including sub-LSB contributions.
+    float phase=fract(vRound+dot(gl_FragCoord.xy,vec2(0.75487767,0.56984029)));
+    energy=floor(255.0*energy+phase)/255.0;
+  }
+  gl_FragColor=vec4(energy,0.0,0.0,1.0);
+}`;
+
+  // Locked Option A: Seamless tactile gypsum plaster + oblique architectural skylight shadow
+  var sharedBackdropGLSL = [
+    "uniform sampler2D uCaustic;",
+    "uniform sampler2D uWallTex;",
+    "uniform vec2 uViewport;",
+    "uniform vec2 uWallCenter;",
+    "uniform float uWallScale;",
+    "uniform vec2 uLensCenter;",
+    "uniform float uDichroicAmt;",
+    "uniform float uFoldGamma;",
+    "uniform float uSpotDim;",
+    "",
+    "vec3 dichroicPalette(float t){",
+    "  // Iridescent acrylic film transmission spectrum: electric cyan -> luminous rose-magenta -> warm gold",
+    "  vec3 cCyan = vec3(0.32, 0.94, 1.00);",
+    "  vec3 cRose = vec3(1.00, 0.38, 0.78);",
+    "  vec3 cGold = vec3(1.00, 0.84, 0.44);",
+    "  float a = smoothstep(0.08, 0.52, t);",
+    "  float b = smoothstep(0.50, 0.92, t);",
+    "  return mix(mix(cCyan, cRose, a), cGold, b);",
+    "}",
+    "",
+    "vec3 sampleStage(vec2 uv){",
+    "  float asp = uViewport.x / max(uViewport.y, 1.0);",
+    "  vec2 p = (uv - 0.5) * vec2(asp, 1.0);",
+    "",
+    "  // Seamless tactile hand-troweled gypsum plaster wall",
+    "  vec4 wBroad = texture2D(uWallTex, p * 0.95 + vec2(0.13, 0.27));",
+    "  vec4 wFine  = texture2D(uWallTex, p * 3.55 + vec2(0.61, 0.43));",
+    "  float plasterCloud = wBroad.r * 0.66 + wFine.r * 0.34;",
+    "  vec2  wallNorm2D   = (wBroad.gb - 0.5) * 0.65 + (wFine.gb - 0.5) * 1.05;",
+    "  float fineGrain    = (wFine.a - 0.5) * 0.048;",
+    "  float wallAlbedo   = 0.87 + 0.25 * plasterCloud + fineGrain;",
+    "  float roomBounce   = exp(-dot(p - vec2(0.20, 0.05), p - vec2(0.20, 0.05)) * 0.65);",
+    "",
+    "  // Locked Option A: Poetic oblique architectural skylight bands grazing the dark left plaster",
+    "  float d = p.x * 0.68 + p.y * 0.73;",
+    "  float b1 = d + 0.24;",
+    "  float b2 = d + 0.68;",
+    "  float shaft1 = exp(-(b1 * b1) * 28.0);",
+    "  float shaft2 = exp(-(b2 * b2) * 18.0) * 0.72;",
+    "  float falloff = smoothstep(-0.62, 0.52, p.y) * smoothstep(0.32, -0.58, p.x);",
+    "  float skylight = (shaft1 + shaft2) * falloff;",
+    "  vec2  skyDir = normalize(vec2(-0.68, 0.73));",
+    "  float darkGraze = 1.0 + dot(wallNorm2D, skyDir) * 0.44;",
+    "  vec3 baseDark  = vec3(0.026, 0.028, 0.032);",
+    "  vec3 skyWash   = vec3(0.118, 0.112, 0.104) * skylight * darkGraze;",
+    "  vec3 ambBounce = vec3(0.068, 0.064, 0.058) * roomBounce;",
+    "  vec3 col = (baseDark + skyWash + ambBounce) * wallAlbedo;",
+    "",
+    "  float copyPocket = exp(-dot(p - vec2(-0.62, -0.34), p - vec2(-0.62, -0.34)) * 3.6);",
+    "  col *= (1.0 - 0.22 * dot(p, p)) * (1.0 - 0.34 * copyPocket);",
+    "",
+    "  vec2 mp = (p - uWallCenter) / uWallScale;",
+    "  float sr = length(mp);",
+    "  vec3 lampTint = vec3(1.0, 0.952, 0.862);",
+    "",
+    "  vec2 lightVec2D = uLensCenter - p;",
+    "  vec2 lightDir2D = lightVec2D / max(length(lightVec2D), 0.08);",
+    "  float grazing = 1.0 + dot(wallNorm2D, lightDir2D) * 0.25;",
+    "  float litSurface = (0.90 + 0.18 * plasterCloud + fineGrain * 0.85) * grazing;",
+    "",
+    "  float spotCone  = 1.0 - smoothstep(0.68, 1.01, sr);",
+    "  float outerGlow = exp(-sr * sr * 2.05) * 0.16;",
+    "",
+    "  float solidShadow = 0.0;",
+    "  float causticLum  = 0.0;",
+    "  float dichroicPh  = 0.5;",
+    "  if (abs(mp.x) < 1.0 && abs(mp.y) < 1.0) {",
+    "    vec2 cuv = mp * 0.5 + 0.5;",
+    "    float pe = 0.0046;",
+    "    float pd = pe * 0.7071;",
+    "    vec4 c0 = texture2D(uCaustic, cuv);",
+    "    float sh = c0.g * 0.24;",
+    "    sh += texture2D(uCaustic, clamp(cuv + vec2( pe,  0.0), 0.002, 0.998)).g * 0.10;",
+    "    sh += texture2D(uCaustic, clamp(cuv + vec2(-pe,  0.0), 0.002, 0.998)).g * 0.10;",
+    "    sh += texture2D(uCaustic, clamp(cuv + vec2( 0.0,  pe), 0.002, 0.998)).g * 0.10;",
+    "    sh += texture2D(uCaustic, clamp(cuv + vec2( 0.0, -pe), 0.002, 0.998)).g * 0.10;",
+    "    sh += texture2D(uCaustic, clamp(cuv + vec2( pd,  pd), 0.002, 0.998)).g * 0.09;",
+    "    sh += texture2D(uCaustic, clamp(cuv + vec2(-pd,  pd), 0.002, 0.998)).g * 0.09;",
+    "    sh += texture2D(uCaustic, clamp(cuv + vec2( pd, -pd), 0.002, 0.998)).g * 0.09;",
+    "    sh += texture2D(uCaustic, clamp(cuv + vec2(-pd, -pd), 0.002, 0.998)).g * 0.09;",
+    "    solidShadow = sh;",
+    "",
+    "    float raw = c0.r + c0.b * (16.0 / 255.0) * uFoldGamma;",
+    "    dichroicPh = clamp(c0.b / max(raw, 0.0005), 0.0, 1.0);",
+    "    float lum = (raw / 0.34) * 0.90;",
+    "    if (lum > 0.88) {",
+    "      float ex = lum - 0.88;",
+    "      lum = 0.88 + (ex / (1.0 + ex * 1.8)) * 0.24;",
+    "    }",
+    "    float boxFade = smoothstep(1.0, 0.92, max(abs(mp.x), abs(mp.y)));",
+    "    causticLum = lum * boxFade;",
+    "  }",
+    "",
+    "  float directSpot = (spotCone * 0.60 + outerGlow) * (1.0 - solidShadow * 0.96) * (1.0 - uSpotDim * 0.28);",
+    "  vec3 causticTint = lampTint;",
+    "  if (uDichroicAmt > 0.005) {",
+    "    vec3 irid = dichroicPalette(dichroicPh);",
+    "    // Bright caustic ridges carry a crisp pearlescent highlight inside the vivid dichroic color",
+    "    vec3 dichCol = mix(irid, vec3(0.98, 0.96, 1.0), smoothstep(0.62, 1.15, causticLum) * 0.36);",
+    "    causticTint = mix(lampTint, dichCol * 1.14, uDichroicAmt);",
+    "  }",
+    "  col += lampTint * (directSpot * litSurface) + causticTint * (causticLum * mix(1.0, litSurface, 0.54));",
+    "",
+    "  vec2 beamVec = uWallCenter - uLensCenter;",
+    "  vec2 beamDir = beamVec / max(length(beamVec), 1e-4);",
+    "  vec2 rel = p - uLensCenter;",
+    "  float along = dot(rel, beamDir);",
+    "  float perp = abs(dot(rel, vec2(-beamDir.y, beamDir.x)));",
+    "  float beamMask = smoothstep(-0.08, 0.14, along) * smoothstep(0.64, 0.06, along);",
+    "  float beamWidth = 0.14 + 0.22 * max(along, 0.0);",
+    "  col += vec3(1.0, 0.95, 0.85) * exp(-(perp * perp) / (beamWidth * beamWidth)) * beamMask * 0.055;",
+    "  return col;",
+    "}"
+  ].join("\n");
+
+  var bgVS = [
+    "attribute vec2 aPos;",
+    "varying vec2 vUv;",
+    "void main(){ vUv = aPos * 0.5 + 0.5; gl_Position = vec4(aPos, 0.0, 1.0); }"
+  ].join("\n");
+  var bgFS = "precision highp float;\nvarying vec2 vUv;\n" + sharedBackdropGLSL +
+    "\nvoid main(){ gl_FragColor = vec4(clamp(sampleStage(vUv), 0.0, 1.0), 1.0); }";
+
+  var lensVS = [
+    "attribute vec3 aPos;",
+    "attribute vec3 aNorm;",
+    "attribute float aPart;",
+    "attribute float aRimH;",
+    "uniform vec3 uAngles;",
+    "uniform vec2 uScale;",
+    "uniform vec2 uCentre;",
+    "uniform float uZShift;",
+    "varying vec3 vNorm;",
+    "varying vec3 vLocal;",
+    "varying float vPart;",
+    "varying float vRimH;",
+    "vec3 turn(vec3 v){",
+    "  vec3 c = cos(uAngles), s = sin(uAngles);",
+    "  v = vec3(v.x, c.x * v.y - s.x * v.z, s.x * v.y + c.x * v.z);",
+    "  v = vec3(c.y * v.x + s.y * v.z, v.y, -s.y * v.x + c.y * v.z);",
+    "  return vec3(c.z * v.x - s.z * v.y, s.z * v.x + c.z * v.y, v.z);",
+    "}",
+    "void main(){",
+    "  vLocal = aPos;",
+    "  vPart = aPart;",
+    "  vRimH = aRimH;",
+    "  vec3 p = turn(aPos + vec3(0.0, 0.0, uZShift));",
+    "  vNorm = normalize(turn(aNorm));",
+    "  float w = 1.0 - p.z * 0.13;",
+    "  gl_Position = vec4(uCentre * w + p.xy * uScale, -p.z * 0.35, w);",
+    "}"
+  ].join("\n");
+
+  var lensFS = [
+    "precision highp float;",
+    sharedBackdropGLSL,
+    "uniform sampler2D uLensSurf;",
+    "uniform vec3 uAngles;",
+    "uniform float uMaxSlope;",
+    "uniform float uHalfSeg;",
+    "uniform float uCapR;",
+    "uniform float uZBack;",
+    "uniform float uZFrontBase;",
+    "uniform float uZFrontSpan;",
+    "uniform float uYHalf;",
+    "uniform vec2 uScale, uCentre, uGrid;",
+    "uniform float uWallZ, uZShift, uContourCount;",
+    "uniform float uCenterY;",
+    "uniform float uDichroic;",
+    "varying vec3 vNorm;",
+    "varying vec3 vLocal;",
+    "varying float vPart;",
+    "varying float vRimH;",
+    "",
+    "vec3 turnF(vec3 v){",
+    "  vec3 c = cos(uAngles), s = sin(uAngles);",
+    "  v = vec3(v.x, c.x * v.y - s.x * v.z, s.x * v.y + c.x * v.z);",
+    "  v = vec3(c.y * v.x + s.y * v.z, v.y, -s.y * v.x + c.y * v.z);",
+    "  return vec3(c.z * v.x - s.z * v.y, s.z * v.x + c.z * v.y, v.z);",
+    "}",
+    "vec3 invTurnF(vec3 v){",
+    "  vec3 c = cos(uAngles), s = sin(uAngles);",
+    "  v = vec3(c.z * v.x + s.z * v.y, -s.z * v.x + c.z * v.y, v.z);",
+    "  v = vec3(c.y * v.x - s.y * v.z, v.y, s.y * v.x + c.y * v.z);",
+    "  return vec3(v.x, c.x * v.y + s.x * v.z, -s.x * v.y + c.x * v.z);",
+    "}",
+    "",
+    "vec3 sampleSurfData(vec2 pXY){",
+    "  vec2 uv = vec2(pXY.x * 0.5 + 0.5, (pXY.y / max(2.0 * uYHalf, 0.01)) * 0.5 + 0.5);",
+    "  vec2 size = vec2(uGrid.x, 2.0*uGrid.y+1.0);",
+    "  vec2 tc = (clamp(uv,0.0,1.0)*(uGrid-1.0)+0.5)/size;",
+    "  vec4 s = texture2D(uLensSurf, tc);",
+    "  vec2 sl = ((s.rb*256.0+s.ga)*255.0-32768.0)*(uMaxSlope/32767.0);",
+    "  vec2 h = texture2D(uLensSurf, tc+vec2(0.0,uGrid.y/size.y)).rg;",
+    "  float zFront = uZFrontBase + uZFrontSpan * (1.0-dot(h,vec2(256.0,1.0))/257.0);",
+    "  return vec3(sl, zFront);",
+    "}",
+    "",
+    "vec2 contourPoint(float i){",
+    "  vec4 b=texture2D(uLensSurf,vec2((i+0.5)/uGrid.x,(2.0*uGrid.y+0.5)/(2.0*uGrid.y+1.0)));",
+    "  return (b.rb*256.0+b.ga)*(2.0/257.0)-1.0;",
+    "}",
+    "float cross2(vec2 a,vec2 b){return a.x*b.y-a.y*b.x;}",
+    "float intersectCapsuleWall(vec2 P, vec2 D, out vec2 sideNormal){",
+    "  sideNormal=vec2(0.0);",
+    "  if (uContourCount>0.0) {",
+    "    float best=1e6;",
+    "    vec2 a=contourPoint(uContourCount-1.0);",
+    "    for(int i=0;i<96;i++){",
+    "      if(float(i)>=uContourCount) break;",
+    "      vec2 b=contourPoint(float(i)), e=b-a;",
+    "      float den=cross2(D,e);",
+    "      if(abs(den)>1e-8){",
+    "        float t=cross2(a-P,e)/den, f=cross2(a-P,D)/den;",
+    "        if(t>0.0001 && t<best && f>=0.0 && f<=1.0){",
+    "          best=t; sideNormal=normalize(vec2(e.y,-e.x))*sign(den);",
+    "        }",
+    "      }",
+    "      a=b;",
+    "    }",
+    "    return best;",
+    "  }",
+    "  vec2 Q = vec2(P.x, P.y - uCenterY);",
+    "  float tBest = 1e6;",
+    "  float a = dot(D, D);",
+    "  if (a < 1e-6) return tBest;",
+    "  if (uHalfSeg < 0.001) {",
+    "    float b = dot(Q, D);",
+    "    float c = dot(Q, Q) - uCapR * uCapR;",
+    "    float disc = max(b * b - a * c, 0.0);",
+    "    float t = (-b + sqrt(disc)) / a;",
+    "    if (t > 0.0015) tBest = t;",
+    "    return tBest;",
+    "  }",
+    "  if (abs(D.y) > 1e-5) {",
+    "    float tTop = (uCapR - Q.y) / D.y;",
+    "    if (tTop > 0.0015 && tTop < tBest && abs(Q.x + D.x * tTop) <= uHalfSeg + 0.002) tBest = tTop;",
+    "    float tBot = (-uCapR - Q.y) / D.y;",
+    "    if (tBot > 0.0015 && tBot < tBest && abs(Q.x + D.x * tBot) <= uHalfSeg + 0.002) tBest = tBot;",
+    "  }",
+    "  vec2 Pr = vec2(Q.x - uHalfSeg, Q.y);",
+    "  float br = dot(Pr, D), cr = dot(Pr, Pr) - uCapR * uCapR;",
+    "  float dr = br * br - a * cr;",
+    "  if (dr >= 0.0) {",
+    "    float tr = (-br + sqrt(dr)) / a;",
+    "    if (tr > 0.0015 && tr < tBest && (Q.x + D.x * tr) >= uHalfSeg - 0.002) tBest = tr;",
+    "  }",
+    "  vec2 Pl = vec2(Q.x + uHalfSeg, Q.y);",
+    "  float bl = dot(Pl, D), cl = dot(Pl, Pl) - uCapR * uCapR;",
+    "  float dl = bl * bl - a * cl;",
+    "  if (dl >= 0.0) {",
+    "    float tl = (-bl + sqrt(dl)) / a;",
+    "    if (tl > 0.0015 && tl < tBest && (Q.x + D.x * tl) <= -uHalfSeg + 0.002) tBest = tl;",
+    "  }",
+    "  return tBest;",
+    "}",
+    "",
+    "void intersectLensExit(vec3 P, vec3 D, out vec3 Pexit, out vec3 NoutLoc, out float hitFace){",
+    "  float tBest = 1e6;",
+    "  hitFace = 1.0;",
+    "  if (D.z < -1e-4) {",
+    "    float tB = (uZBack - P.z) / D.z;",
+    "    if (tB > 0.0015 && tB < tBest) { tBest = tB; hitFace = 2.0; }",
+    "  }",
+    "  if (D.z > 1e-4) {",
+    "    float zMid = uZFrontBase + 0.5 * uZFrontSpan;",
+    "    float t0 = max(0.0015, (zMid - P.z) / D.z);",
+    "    float tF=t0;",
+    "    for(int i=0;i<4;i++){",
+    "      vec3 sf=sampleSurfData(P.xy+D.xy*tF);",
+    "      float dz=D.z+dot(sf.xy,D.xy);",
+    "      if(abs(dz)>1e-5) tF-=(P.z+D.z*tF-sf.z)/dz;",
+    "    }",
+    "    if (tF > 0.0015 && tF < tBest) { tBest = tF; hitFace = 0.0; }",
+    "  }",
+    "  vec2 sideNormal;",
+    "  float tC = intersectCapsuleWall(P.xy, D.xy, sideNormal);",
+    "  if (tC > 0.0015 && tC < tBest) { tBest = tC; hitFace = 1.0; }",
+    "",
+    "  Pexit = P + D * tBest;",
+    "  if (hitFace > 1.5) {",
+    "    NoutLoc = vec3(0.0, 0.0, -1.0);",
+    "  } else if (hitFace < 0.5) {",
+    "    vec3 sf = sampleSurfData(Pexit.xy);",
+    "    NoutLoc = normalize(vec3(sf.xy, 1.0));",
+    "  } else {",
+    "    float cxCl = clamp(Pexit.x, -uHalfSeg, uHalfSeg);",
+    "    vec2 rr = vec2(Pexit.x - cxCl, Pexit.y - uCenterY);",
+    "    NoutLoc = vec3(uContourCount>0.0 ? sideNormal : rr/max(length(rr),1e-5),0.0);",
+    "  }",
+    "}",
+    "",
+    "vec3 studioSoftbox(vec3 d){",
+    "  float u = atan(d.x, d.z + 1e-5);",
+    "  float v = asin(clamp(d.y, -1.0, 1.0));",
+    "  float diag = u * 0.72 + v * 1.18;",
+    "  float panel = smoothstep(-0.48, -0.26, diag) * (1.0 - smoothstep(0.30, 0.48, diag));",
+    "  float e1 = (diag - 0.48) / 0.036;",
+    "  float e2 = (u - 1.65 + 0.55 * v) / 0.36;",
+    "  float e3 = (v - 0.44 + u * 0.22) / 0.13;",
+    "  vec3 base = vec3(0.08, 0.09, 0.105);",
+    "  base += panel * vec3(0.24, 0.25, 0.27);",
+    "  base += exp(-(e1 * e1)) * vec3(0.56, 0.57, 0.59);",
+    "  base += exp(-(e2 * e2)) * vec3(0.54, 0.52, 0.48);",
+    "  base += exp(-(e3 * e3)) * vec3(0.24, 0.25, 0.27);",
+    "  return base;",
+    "}",
+    "",
+    "void main(){",
+    "  vec3 pWorld = turnF(vLocal + vec3(0.0,0.0,uZShift));",
+    "  vec3 V = normalize(vec3(0.0,0.0,1.0/0.13)-pWorld);",
+    "  vec3 N1 = normalize(vNorm);",
+    "  if (vPart < 0.5) {",
+    "    vec3 sfFront = sampleSurfData(vLocal.xy);",
+    "    vec3 nFrontLoc = normalize(vec3(sfFront.xy, 1.0));",
+    "    N1 = normalize(turnF(nFrontLoc));",
+    "  }",
+    "  if (dot(N1, V) < 0.0) N1 = -N1;",
+    "",
+    "  vec3 into = refract(-V, N1, 1.0 / 1.49);",
+    "  vec3 Dloc = normalize(invTurnF(into));",
+    "",
+    "  vec3 Pexit, NoutLoc;",
+    "  float hitFace;",
+    "  intersectLensExit(vLocal, Dloc, Pexit, NoutLoc, hitFace);",
+    "  vec3 NoutW = normalize(turnF(NoutLoc));",
+    "  vec3 exitRay = refract(into, -NoutW, 1.49);",
+    "  float tir = 1.0 - step(0.01, length(exitRay));",
+    "",
+    "  if (tir > 0.5) {",
+    "    vec3 Dref = normalize(reflect(Dloc, -NoutLoc));",
+    "    vec3 Pexit2, NoutLoc2;",
+    "    float hitFace2;",
+    "    intersectLensExit(Pexit + Dref * 0.004, Dref, Pexit2, NoutLoc2, hitFace2);",
+    "    vec3 into2 = normalize(turnF(Dref));",
+    "    vec3 NoutW2 = normalize(turnF(NoutLoc2));",
+    "    vec3 exitRay2 = refract(into2, -NoutW2, 1.49);",
+    "    if (length(exitRay2) > 0.01) {",
+    "      exitRay = exitRay2;",
+    "      Pexit = Pexit2;",
+    "      tir = 0.22;",
+    "    }",
+    "  }",
+    "",
+    "  vec3 exitW = turnF(Pexit + vec3(0.0,0.0,uZShift));",
+    "  vec3 transmit=studioSoftbox(exitRay);",
+    "  if(tir>0.5) transmit=studioSoftbox(turnF(reflect(Dloc,-NoutLoc)));",
+    "  else if(exitRay.z < -1e-6){",
+    "    float t=(uWallZ-exitW.z)/exitRay.z;",
+    "    vec2 wallHit=exitW.xy+t*exitRay.xy;",
+    "    vec2 wallUV=0.5+0.5*(uCentre+uScale*wallHit/(1.0-0.13*uWallZ));",
+    "    if(t>=0.0) transmit=sampleStage(wallUV);",
+    "  }",
+    "",
+    "  vec3 R = reflect(-V, N1);",
+    "  vec3 refl = studioSoftbox(R);",
+    "  if (vPart > 1.5 && hitFace < 0.5) {",
+    "    vec3 Rcurve = reflect(-V, -NoutW);",
+    "    refl = mix(refl, studioSoftbox(Rcurve), 0.30);",
+    "  }",
+    "",
+    "  float ndv = max(dot(V, N1), 0.0);",
+    "  float fres = 0.042 + 0.958 * pow(max(1.0 - ndv, 0.0), 4.6);",
+    "  float cxCl = clamp(vLocal.x, -uHalfSeg, uHalfSeg);",
+    "  float dRim = length(vec2(vLocal.x - cxCl, vLocal.y - uCenterY)) / max(uCapR, 0.01);",
+    "  // Custom contour lenses (e.g. Bonsai Pot) use exact vertex vRimH instead of circular dRim (prevents grey upper ears!)",
+    "  float rim = (uCenterY < -0.1) ? 0.0 : smoothstep(0.955, 1.0, dRim);",
+    "",
+    "  vec3 col = transmit * vec3(0.96, 0.97, 0.985) * (1.0 - 0.28 * fres) + refl * (0.075 + 0.54 * fres);",
+    "",
+    "  float u = atan(R.x, R.z + 1e-5);",
+    "  float v = asin(clamp(R.y, -1.0, 1.0));",
+    "  float s1 = (v + 0.36 * u - 1.12) / 0.055;",
+    "  float s2 = (u - 0.46 * v - 1.24) / 0.032;",
+    "  float strip = exp(-(s1 * s1));",
+    "  float thin  = exp(-(s2 * s2));",
+    "  float spec  = pow(clamp(dot(R, normalize(vec3(0.82, 0.42, 0.38))), 0.0, 1.0), 110.0);",
+    "  col += vec3(0.95, 0.94, 0.92) * (strip * 0.24 + thin * 0.15 + spec * 0.22);",
+    "  if (vPart < 0.5 || vPart > 1.5) {",
+    "    float contourRim = max(rim, (vPart < 0.5) ? smoothstep(0.35, 1.0, vRimH) * 0.95 : 0.0);",
+    "    col += contourRim * vec3(0.34, 0.35, 0.38) * (0.45 + abs(N1.x) * 0.55);",
+    "  }",
+    "",
+    "  // Dichroic thin-film interference coating on acrylic lens (angle & slope dependent rainbow foil sheen)",
+    "  if (uDichroic > 0.5) {",
+    "    float opd = 1.65 * (1.0 - ndv) + length(N1.xy) * 1.15 + (vLocal.x * 0.38 - vLocal.y * 0.28);",
+    "    vec3 film = 0.54 + 0.46 * cos(6.28318 * (opd + vec3(0.02, 0.35, 0.68)));",
+    "    vec3 transFilm = 0.78 + 0.22 * cos(6.28318 * (opd + 0.50 + vec3(0.02, 0.35, 0.68)));",
+    "    col = col * mix(vec3(1.0), transFilm, 0.48) + film * (0.14 + 0.56 * fres + rim * 0.42 + (strip + thin) * 0.22);",
+    "  }",
+    "",
+    "  if (vPart > 0.5 && vPart < 1.5) {",
+    "    float lip = smoothstep(0.84, 0.99, vRimH) + (1.0 - smoothstep(0.01, 0.16, vRimH));",
+    "    col = transmit * vec3(0.90, 0.93, 0.95) * (1.0 - 0.32 * fres) + refl * (0.18 + 0.54 * fres);",
+    "    col += vec3(0.42, 0.43, 0.46) * lip * (0.60 + 0.45 * fres);",
+    "    col += vec3(0.95, 0.94, 0.92) * (strip * 0.22 + spec * 0.28);",
+    "    if (uDichroic > 0.5) {",
+    "      vec3 edgeFilm = 0.55 + 0.45 * cos(6.28318 * (vRimH * 0.6 + N1.x * 0.5 + vec3(0.0, 0.33, 0.67)));",
+    "      col += edgeFilm * (0.28 + 0.32 * lip);",
+    "    }",
+    "  }",
+    "  if (tir > 0.5) {",
+    "    col = mix(col, refl * 1.05, 0.52);",
+    "  } else if (tir > 0.1) {",
+    "    col = mix(col, transmit * vec3(0.94, 0.96, 0.98) + refl * 0.35, 0.28);",
+    "  }",
+    "",
+    "  col = col / (1.0 + 0.22 * col);",
+    "  gl_FragColor = vec4(clamp(col, 0.0, 1.0), 1.0);",
+    "}"
+  ].join("\n");
+
+  // One nearest-filtered, power-of-two RGBA8 atlas for the vertex tracer.
+  function buildStackAtlas(M, D) {
+    var tile = Math.max(M.meta.gx, D.meta.gx), width = 2 * tile, height = 4 * tile;
+    var pixels = new Uint8Array(width * height * 4);
+    var owners = D.meta._owners, supportBytes = D.meta._support;
+    var support = new DataView(supportBytes.buffer, supportBytes.byteOffset, supportBytes.byteLength);
+    function putPair(off, value) {
+      pixels[off] = value >>> 8;
+      pixels[off + 1] = value & 255;
+    }
+    function encodeSigned(x, range) {
+      return 32768 + Math.round(Math.max(-1, Math.min(1, x / range)) * 32767);
+    }
+    var nominal = new Float32Array(2 * D.meta.gx * D.meta.gy), nominalScale = 1e-8;
+    [M, D].forEach(function (lens, id) {
+      var meta = lens.meta, side = meta.gx, count = side * side;
+      var raw = meta._raw, dv = new DataView(raw.buffer, raw.byteOffset, raw.byteLength);
+      for (var i = 0; i < count; i++) {
+        var ix = i % side, iy = Math.floor(i / side);
+        var off = 4 * ((iy + id * tile) * width + ix);
+        var sx = dv.getInt16(i * 2, true), sy = dv.getInt16((i + count) * 2, true);
+        var h = dv.getUint16(count * 4 + 2 * i, true);
+        putPair(off, sx + 32768);
+        putPair(off + 2, sy + 32768);
+        putPair(off + 4 * tile, h);
+        if (id === 0) continue;
+        var tx = owners[2 * i], ty = owners[2 * i + 1];
+        pixels[off + 4 * tile + 2] = tx;
+        pixels[off + 4 * tile + 3] = ty;
+        var chart = support.getFloat32(4 * (ty * meta.side + tx), true);
+        var code = Math.round(chart * (16777215 / 0.125));
+        var cOff = 4 * ((iy + 2 * tile) * width + tile + ix);
+        pixels[cOff] = code >>> 16;
+        pixels[cOff + 1] = (code >>> 8) & 255;
+        pixels[cOff + 2] = code & 255;
+
+        // Reverse the stored exit refraction once per node. This smooth field
+        // allows branch-exact normal reconstruction between grid nodes.
+        var nx = -sx * (meta.ms / 32767), ny = -sy * (meta.ms / 32767);
+        var nl = Math.hypot(nx, ny, 1), nz = 1 / nl;
+        nx /= nl; ny /= nl;
+        var ox = (tx + 0.5) / meta.side - ix / (side - 1);
+        var oy = (ty + 0.5) / meta.side - iy / (side - 1);
+        var oz = -3 - (meta.zn + (meta.zx - meta.zn) * (h / 65535));
+        var ol = Math.hypot(ox, oy, oz);
+        ox /= ol; oy /= ol; oz /= ol;
+        var ci = -(ox * nx + oy * ny + oz * nz), eta = 1 / 1.49;
+        var k = eta * ci - Math.sqrt(Math.max(0, 1 - eta * eta * (1 - ci * ci)));
+        var dx = eta * ox + k * nx, dy = eta * oy + k * ny;
+        nominal[2 * i] = dx; nominal[2 * i + 1] = dy;
+        nominalScale = Math.max(nominalScale, Math.abs(dx), Math.abs(dy));
+      }
+    });
+    for (var i = 0; i < nominal.length / 2; i++) {
+      var row = Math.floor(i / D.meta.gx), col = i % D.meta.gx;
+      var off = 4 * ((2 * tile + row) * width + col);
+      putPair(off, encodeSigned(nominal[2 * i], nominalScale));
+      putPair(off + 2, encodeSigned(nominal[2 * i + 1], nominalScale));
+    }
+    var tex = makeTex2D(width, height, pixels);
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.bindTexture(gl.TEXTURE_2D, null);
+    pixels.fill(0);
+    nominal.fill(0);
+    M.meta.wipe();
+    D.meta.wipe();
+    return { tex: tex, tile: tile, nominalScale: nominalScale };
+  }
+
+  function buildLensGPU(D, causticImg, needsAtlas) {
+    var Gx = D.gx, Gy = D.gy, N = Gx * Gy;
+    var raw = D._raw;
+    var dv = new DataView(raw.buffer, raw.byteOffset, raw.byteLength);
+    var sx = new Float32Array(N), sy = new Float32Array(N), z = new Float32Array(N), zNormArr = new Float32Array(N);
+    var maxSl = D.ms, zMin = D.zn, zMax = D.zx, yHalf = D.yh;
+    var fz = D.fz || -3.0;
+    var cy3 = D.cy3 || 0.0;
+    var offSy = N * 2, offZ = N * 4;
+
+    // Two 16-bit slope channels, a height plane, then the optional perimeter.
+    var contourCount = D.ct ? D.ct.length : 0;
+    var rgba = new Uint8Array(Gx * (2 * Gy + 1) * 4);
+    function put16(offset, value) {
+      rgba[offset] = value >>> 8;
+      rgba[offset + 1] = value & 255;
+    }
+    for (var j = 0; j < contourCount; j++) {
+      put16(8*N+4*j, Math.round((D.ct[j][0]+1)*32767.5));
+      put16(8*N+4*j+2, Math.round((D.ct[j][1]+1)*32767.5));
+    }
+    for (var i = 0; i < N; i++) {
+      var sxi = dv.getInt16(i * 2, true);
+      var syi = dv.getInt16(offSy + i * 2, true);
+      var h16 = D.heightBits === 16;
+      var zi = h16 ? dv.getUint16(offZ + 2 * i, true) : raw[offZ + i];
+      sx[i] = (sxi / 32767.0) * maxSl;
+      sy[i] = (syi / 32767.0) * maxSl;
+      zNormArr[i] = zi / (h16 ? 65535 : 255);
+      z[i]  = zMin + (zMax - zMin) * zNormArr[i];
+      put16(4*i, sxi+32768);
+      put16(4*i+2, syi+32768);
+      put16(4*(N+i), h16 ? zi : 257*zi);
+    }
+
+    var surfTex = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, surfTex);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, Gx, 2*Gy+1, 0, gl.RGBA, gl.UNSIGNED_BYTE, rgba);
+    gl.bindTexture(gl.TEXTURE_2D, null);
+
+    var causticSrcTex = causticImg ? makeTex2D(1024, 1024, causticImg) : null;
+
+    function bilerp(arr, x, y) {
+      var fx = Math.max(0, Math.min(Gx - 1.0001, (x + 0.5) * (Gx - 1)));
+      var fy = Math.max(0, Math.min(Gy - 1.0001, ((y / yHalf) * 0.5 + 0.5) * (Gy - 1)));
+      var ix = fx | 0, iy = fy | 0;
+      var tx = fx - ix, ty = fy - iy;
+      var k00 = iy * Gx + ix;
+      return (1 - ty) * ((1 - tx) * arr[k00] + tx * arr[k00 + 1]) +
+             ty       * ((1 - tx) * arr[k00 + Gx] + tx * arr[k00 + Gx + 1]);
+    }
+
+    function restHit(x, y, zv, sxv, syv) {
+      var len = Math.hypot(sxv, syv, 1.0);
+      var nox = -sxv / len, noy = -syv / len, noz = 1.0 / len;
+      var eta2 = 1.49;
+      var cos2 = noz;
+      var k2 = Math.max(0.0, 1.0 - eta2 * eta2 * (1.0 - cos2 * cos2));
+      var c = eta2 * cos2 - Math.sqrt(k2);
+      var d2x = c * nox, d2y = c * noy, d2z = -eta2 + c * noz;
+      var t = (fz - zv) / Math.min(d2z, -0.08);
+      return [x + d2x * t, y + d2y * t];
+    }
+
+    // 1. Snell caustic mesh
+    var isCustom = D.s === 2 && D.ct;
+    var Rc = D.s === 0 ? 78 : (isCustom ? 46 : 34);
+    var perimC = isCustom ? contourPerimeter(D.ct, 0.497) : stadiumPerimeter(D.hsm, D.crm * 0.998, 168);
+    var Ac = perimC.length;
+    var hxStep = (1.0 / (Gx - 1)) * 0.85;
+    var hyStep = (2.0 * yHalf / (Gy - 1)) * 0.85;
+    var eps = 0.0052;
+    var cVerts = [], cIdx = [];
+
+    function pushC(x, y) {
+      var zv = bilerp(z, x, y);
+      var sxv = bilerp(sx, x, y);
+      var syv = bilerp(sy, x, y);
+      var dsx_dx = (bilerp(sx, x + hxStep, y) - bilerp(sx, x - hxStep, y)) / (2.0 * hxStep);
+      var dsy_dx = (bilerp(sy, x + hxStep, y) - bilerp(sy, x - hxStep, y)) / (2.0 * hxStep);
+      var dsx_dy = (bilerp(sx, x, y + hyStep) - bilerp(sx, x, y - hyStep)) / (2.0 * hyStep);
+      var dsy_dy = (bilerp(sy, x, y + hyStep) - bilerp(sy, x, y - hyStep)) / (2.0 * hyStep);
+      var h0 = restHit(x, y, zv, sxv, syv);
+      var hx = restHit(x + eps, y, zv, sxv + eps * dsx_dx, syv + eps * dsy_dx);
+      var hy = restHit(x, y + eps, zv, sxv + eps * dsx_dy, syv + eps * dsy_dy);
+      var det0 = Math.abs(((hx[0] - h0[0]) / eps) * ((hy[1] - h0[1]) / eps) -
+                          ((hx[1] - h0[1]) / eps) * ((hy[0] - h0[0]) / eps));
+      cVerts.push(x, y, zv, sxv, syv, dsx_dx, dsy_dx, dsx_dy, dsy_dy, h0[0], h0[1], det0, 1.0);
+    }
+
+    var cyOpt = cy3 * 0.5;
+    for (var r = 0; r <= Rc; r++) {
+      var frac = r / Rc;
+      for (var a = 0; a < Ac; a++) {
+        var px = perimC[a][0], py = perimC[a][1];
+        var sxSp = isCustom ? 0.0 : Math.max(-D.hsm, Math.min(D.hsm, px));
+        var sySp = isCustom ? cyOpt : 0.0;
+        pushC(sxSp + (px - sxSp) * frac, sySp + (py - sySp) * frac);
+      }
+    }
+    for (var r2 = 0; r2 < Rc; r2++) {
+      for (var a2 = 0; a2 < Ac; a2++) {
+        var an = (a2 + 1) % Ac;
+        var v00 = r2 * Ac + a2, v01 = r2 * Ac + an;
+        var v10 = (r2 + 1) * Ac + a2, v11 = (r2 + 1) * Ac + an;
+        cIdx.push(v00, v10, v01, v01, v10, v11);
+      }
+    }
+
+    // 2. 3D Solid Lens Mesh
+    var Rm = D.s === 0 ? 54 : (isCustom ? 30 : 26);
+    var perimM = isCustom ? contourPerimeter(D.ct, 1.0) : stadiumPerimeter(D.hs, D.cr, 180);
+    var Am = perimM.length;
+    var mVerts = [], mIdx = [];
+    function mPush(p, n, part, rimH) {
+      mVerts.push(p[0], p[1], p[2], n[0], n[1], n[2], part, rimH);
+    }
+    function mPos(rm, am) {
+      am = (am + Am) % Am;
+      var frac = rm / Rm;
+      var px = perimM[am][0], py = perimM[am][1];
+      var sxSp = isCustom ? 0.0 : Math.max(-D.hs, Math.min(D.hs, px));
+      var sySp = isCustom ? cy3 : 0.0;
+      var x = sxSp + (px - sxSp) * frac;
+      var y = sySp + (py - sySp) * frac;
+      var zNorm = bilerp(zNormArr, x * 0.5, y * 0.5);
+      // True physical convexity: thickest GJE point (most negative Z, zNorm=0) bulges farthest toward +Z viewer!
+      return [x, y, D.zfb + D.zfs * (1.0 - zNorm)];
+    }
+    for (var rm = 0; rm <= Rm; rm++) {
+      var isEdgeRim = (rm === Rm) ? 1.0 : ((rm === Rm - 1) ? 0.5 : 0.0);
+      for (var am = 0; am < Am; am++) {
+        var p = mPos(rm, am);
+        var sxx = bilerp(sx, p[0] * 0.5, p[1] * 0.5);
+        var syy = bilerp(sy, p[0] * 0.5, p[1] * 0.5);
+        var len = Math.hypot(sxx, syy, 1.0);
+        mPush(p, [sxx / len, syy / len, 1.0 / len], 0, isEdgeRim);
+      }
+    }
+    for (var rm2 = 0; rm2 < Rm; rm2++) {
+      for (var am2 = 0; am2 < Am; am2++) {
+        var amn = (am2 + 1) % Am;
+        var m00 = rm2 * Am + am2, m01 = rm2 * Am + amn;
+        var m10 = (rm2 + 1) * Am + am2, m11 = (rm2 + 1) * Am + amn;
+        mIdx.push(m00, m10, m01, m01, m10, m11);
+      }
+    }
+    var rimBase = mVerts.length / 8;
+    for (var ar = 0; ar < Am; ar++) {
+      var pf = mPos(Rm, ar);
+      var nx = perimM[ar][2], ny = perimM[ar][3];
+      mPush([pf[0], pf[1], pf[2]], [nx, ny, 0.0], 1, 1.0);
+      mPush([pf[0], pf[1], D.zb],  [nx, ny, 0.0], 1, 0.0);
+    }
+    for (var ar2 = 0; ar2 < Am; ar2++) {
+      var arn = (ar2 + 1) % Am;
+      var b0 = rimBase + ar2 * 2, b1 = rimBase + arn * 2;
+      mIdx.push(b0, b0 + 1, b1, b1, b0 + 1, b1 + 1);
+    }
+    var backC = mVerts.length / 8;
+    mPush([0.0, cy3, D.zb], [0.0, 0.0, -1.0], 2, 0.0);
+    var backR = mVerts.length / 8;
+    for (var ab = 0; ab < Am; ab++) {
+      mPush([perimM[ab][0], perimM[ab][1], D.zb], [0.0, 0.0, -1.0], 2, 0.0);
+    }
+    for (var ab2 = 0; ab2 < Am; ab2++) {
+      var abn = (ab2 + 1) % Am;
+      mIdx.push(backC, backR + abn, backR + ab2);
+    }
+
+    var causticV = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, causticV);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(cVerts), gl.STATIC_DRAW);
+    var causticI = gl.createBuffer();
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, causticI);
+    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(cIdx), gl.STATIC_DRAW);
+
+    var meshV = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, meshV);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(mVerts), gl.STATIC_DRAW);
+    var meshI = gl.createBuffer();
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, meshI);
+    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(mIdx), gl.STATIC_DRAW);
+
+    // The paired sheets also feed the stack atlas. Its upload is their last consumer.
+    if (!needsAtlas) D.wipe();
+    sx.fill(0); sy.fill(0); z.fill(0); zNormArr.fill(0); rgba.fill(0);
+    cVerts.fill(0); mVerts.fill(0);
+    if (D.ct) { D.ct.forEach(function (p) { p.fill(0); }); D.ct = null; }
+    return {
+      meta: D, fz: fz, cy3: cy3, contourCount: contourCount,
+      dichroic: D.dichroic ? 1.0 : 0.0,
+      surfTex: surfTex, causticSrcTex: causticSrcTex,
+      foldCoverage: D.k === "fold_heart" ? buildFoldCoverage(causticV, causticI, cIdx.length) : null,
+      causticV: causticV, causticI: causticI, causticCount: cIdx.length,
+      meshV: meshV, meshI: meshI, meshCount: mIdx.length
+    };
+  }
+
+  function initGraphics() {
+    wallTex = makeGalleryWallTex();
+    causticFbo = gl.createFramebuffer();
+    gl.bindFramebuffer(gl.FRAMEBUFFER, causticFbo);
+    function attachReceiver() {
+      causticTex = makeTex2D(CAUSTIC_RES, CAUSTIC_RES, null);
+      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, causticTex, 0);
+      return gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE;
+    }
+    if (!attachReceiver()) {
+      gl.deleteTexture(causticTex);
+      CAUSTIC_RES = 512;
+      if (!attachReceiver()) throw new Error("Gallery framebuffer unavailable");
+    }
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    maxPointSize = gl.getParameter(gl.ALIASED_POINT_SIZE_RANGE)[1];
+    causticProg = compileProgram(causticVS, causticFS);
+    foldCoverageProg = compileProgram(foldCoverageVS, foldCoverageFS);
+    foldCausticProg = compileProgram(causticVS, foldCausticFS);
+    shadowProg = compileProgram(shadowVS, shadowFS);
+    photon4Prog = gl.getParameter(gl.MAX_VERTEX_TEXTURE_IMAGE_UNITS) > 0 ? compileProgram(photon4VS, photon4FS) : null;
+    bgProg = compileProgram(bgVS, bgFS);
+    lensProg = compileProgram(lensVS, lensFS);
+    quadBuf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  }
+
+  // Shared 3D drag interaction state across both Act I and Act II stages
+  var HOME_AZ = 0.0, HOME_EL = 0.0;
+  var az = HOME_AZ, el = HOME_EL, targetAz = HOME_AZ, targetEl = HOME_EL;
+  var dragging = false, manualHold = false, manualScroll = false;
+  var lastX = 0, lastY = 0, releaseTime = 0, hasInteracted = false;
+
+  var scrollPos = 0.0, targetScrollPos = 0.0;
+  var extraPos  = 0.0, targetExtraPos  = 0.0;
+  var activeAct = 1; // 1 = Act I (Moon/Portrait/Logo), 2 = Act II (Extended Lazy Studies)
+
+  function smoothstep(e0, e1, x) {
+    var t = Math.max(0, Math.min(1, (x - e0) / (e1 - e0)));
+    return t * t * (3 - 2 * t);
+  }
+
+  function readAct1Scroll() {
+    var maxScroll = Math.max(1, track.offsetHeight - window.innerHeight);
+    var sy = window.scrollY;
+    // After Logo settles at end of #track, smoothly glide Logo UPWARD and out (2.0 -> 3.0) as #contact sweeps in!
+    if (sy > maxScroll) {
+      var exitT = Math.max(0, Math.min(1, (sy - maxScroll) / Math.max(1, window.innerHeight * 0.92)));
+      return 2.0 + exitT;
+    }
+    var raw = Math.max(0, Math.min(1, sy / maxScroll));
+    if (raw < 0.12) return 0.0;
+    if (raw < 0.44) return smoothstep(0.12, 0.44, raw);
+    if (raw < 0.56) return 1.0;
+    if (raw < 0.88) return 1.0 + smoothstep(0.56, 0.88, raw);
+    return 2.0;
+  }
+
+  function readAct2Scroll() {
+    if (!extraUnlocked) return -1.0;
+    var topY = extraTrack.offsetTop;
+    var sy = window.scrollY;
+    // Before #extraTrack reaches top of viewport (as #contact scrolls away), glide Heart Fold smoothly UP from below (-1.0 -> 0.0)!
+    if (sy < topY) {
+      var enterT = Math.max(0, Math.min(1, (topY - sy) / Math.max(1, window.innerHeight * 0.92)));
+      return -enterT;
+    }
+    var maxScroll = Math.max(1, extraTrack.offsetHeight - window.innerHeight);
+    var raw = Math.max(0, Math.min(1, (sy - topY) / maxScroll));
+    // 5 crisp plateau stops: 0=Heart, 1=Mother Ripples, 2=Mother+Daughter Butterfly, 3=Dichroic Jellyfish, 4=Bonsai Pot
+    var stops = [
+      [0.00, 0.07, 0.0],
+      [0.07, 0.21, 1.0],
+      [0.21, 0.28, 1.0],
+      [0.28, 0.46, 2.0],
+      [0.46, 0.54, 2.0],
+      [0.54, 0.70, 3.0],
+      [0.70, 0.78, 3.0],
+      [0.78, 0.93, 4.0],
+      [0.93, 1.01, 4.0]
+    ];
+    for (var i = 0; i < stops.length; i++) {
+      var st = stops[i];
+      if (raw <= st[1]) {
+        if (i === 0 || st[2] === stops[i - 1][2]) return st[2];
+        return stops[i - 1][2] + (st[2] - stops[i - 1][2]) * smoothstep(st[0], st[1], raw);
+      }
+    }
+    return 4.0;
+  }
+
+  function updateWordDrum(pos) {
+    for (var i = 0; i < 3; i++) {
+      var d = i - pos;
+      var tyPct = d * 112.0;
+      var rotDeg = Math.max(-50, Math.min(50, -d * 42.0));
+      var op = Math.max(0.0, 1.0 - Math.abs(d) * 1.05);
+      dWords[i].style.transform = "translate3d(0," + tyPct.toFixed(2) + "%,0) rotateX(" + rotDeg.toFixed(1) + "deg)";
+      dWords[i].style.opacity = op.toFixed(3);
+    }
+  }
+
+  function updateExtraCaptions(pos) {
+    for (var i = 0; i < extraCaps.length; i++) {
+      var d = Math.abs(i - pos);
+      var op = Math.max(0.0, 1.0 - d * 1.85);
+      var ty = (i - pos) * 26.0;
+      extraCaps[i].style.opacity = op.toFixed(3);
+      extraCaps[i].style.transform = "translate3d(0," + ty.toFixed(1) + "px,0)";
+    }
+  }
+
+  // Lazy-loading gate state (ZERO bytes of lenses-extra.js fetched until intentionally unlocked!)
+  var extraUnlocked = false;
+  var extraLoading  = false;
+  var extraGPU      = null; // { heart, mother, daughter, combined, jelly, bonsai }
+  var overscrollCharge = 0.0;
+  var lastChargePush = 0.0;
+  var CHARGE_GOAL = 340.0;
+
+  function unlockExtraArchive(autoScrollIntoAct2) {
+    if (extraUnlocked || extraLoading || gl.isContextLost()) return;
+    if (!photon4Prog) {
+      moreLabel.textContent = "Extended studies need vertex texture support";
+      return;
+    }
+    extraLoading = true;
+    moreLabel.textContent = "Loading extended studies…";
+    moreFill.style.width = "100%";
+    moreGate.classList.add("unlocked");
+
+    var run = generation;
+    fetchBundleScript("./lenses-extra.js").then(function () {
+      return uploadBundle("b", run);
+    }).then(function (map) {
+      if (run !== generation) return;
+      extraGPU = { heart: map.fold_heart, stack: map.stack, mother: map.dual_mother,
+        daughter: map.dual_daughter, jelly: map.dichroic_jellyfish, bonsai: map.bonsai_pot };
+      extraUnlocked = true;
+      extraLoading = false;
+      restoreExtra = false;
+      moreLabel.textContent = "Extended studies below";
+      extraTrack.classList.add("unlocked");
+      endColophon.classList.add("unlocked");
+      updateExtraCaptions(extraPos);
+      if (autoScrollIntoAct2) window.scrollTo({ top: extraTrack.offsetTop + 10, behavior: reducedMotion.matches ? "auto" : "smooth" });
+    }).catch(function (error) {
+      if (run !== generation) return;
+      extraLoading = false;
+      moreFill.style.width = "0%";
+      moreGate.classList.remove("unlocked");
+      moreLabel.textContent = "Tap to retry extended studies";
+      console.error(error);
+    });
+  }
+
+  function uploadBundle(slot, run) {
+    if (run !== generation || gl.isContextLost()) throw new Error("Graphics context changed");
+    return __pxDecodeBundle(slot).then(function (records) {
+      return Promise.all(records.map(loadImg)).then(function (images) {
+        if (run !== generation || gl.isContextLost()) throw new Error("Graphics context changed");
+        var map = {};
+        records.forEach(function (d, i) {
+          var dual = d.k === "dual_mother" || d.k === "dual_daughter";
+          map[d.k] = buildLensGPU(d, images[i], dual);
+          if (dual && map.dual_mother && map.dual_daughter) map.stack = buildStackAtlas(map.dual_mother, map.dual_daughter);
+        });
+        return map;
+      }).catch(function (error) {
+        records.forEach(function (d) { d.wipe(); });
+        throw error;
+      });
+    });
+  }
+  moreGate.addEventListener("click", function () {
+    if (extraUnlocked) {
+      window.scrollTo({ top: extraTrack.offsetTop + 10, behavior: reducedMotion.matches ? "auto" : "smooth" });
+    } else {
+      unlockExtraArchive(true);
+    }
+  });
+
+  function isAtBannerBottom() {
+    if (extraUnlocked) return false;
+    var bottomDist = document.documentElement.scrollHeight - (window.scrollY + window.innerHeight);
+    return bottomDist <= 28;
+  }
+
+  window.addEventListener("wheel", function (e) {
+    if (extraUnlocked || extraLoading) return;
+    if (e.deltaY > 0 && isAtBannerBottom()) {
+      lastChargePush = performance.now() * 0.001;
+      overscrollCharge = Math.min(CHARGE_GOAL, overscrollCharge + Math.min(e.deltaY, 120));
+      var pct = Math.min(100, Math.round((overscrollCharge / CHARGE_GOAL) * 100));
+      moreFill.style.width = pct + "%";
+      if (overscrollCharge >= CHARGE_GOAL) {
+        unlockExtraArchive(true);
+      }
+    } else if (e.deltaY < 0 && overscrollCharge > 0) {
+      overscrollCharge = Math.max(0, overscrollCharge + e.deltaY * 0.7);
+      moreFill.style.width = Math.round((overscrollCharge / CHARGE_GOAL) * 100) + "%";
+    }
+  }, { passive: true });
+
+  var touchStartY = 0;
+  window.addEventListener("touchstart", function (e) {
+    if (e.touches && e.touches.length) touchStartY = e.touches[0].clientY;
+  }, { passive: true });
+  window.addEventListener("touchmove", function (e) {
+    if (extraUnlocked || extraLoading || !e.touches || !e.touches.length) return;
+    var dy = touchStartY - e.touches[0].clientY;
+    touchStartY = e.touches[0].clientY;
+    if (dy > 0 && isAtBannerBottom()) {
+      lastChargePush = performance.now() * 0.001;
+      overscrollCharge = Math.min(CHARGE_GOAL, overscrollCharge + dy * 1.4);
+      moreFill.style.width = Math.min(100, Math.round((overscrollCharge / CHARGE_GOAL) * 100)) + "%";
+      if (overscrollCharge >= CHARGE_GOAL) unlockExtraArchive(true);
+    }
+  }, { passive: true });
+
+  window.addEventListener("scroll", function () {
+    if (!manualScroll) {
+      targetScrollPos = readAct1Scroll();
+      if (targetScrollPos > 0.06 && !hasInteracted) {
+        hasInteracted = true;
+        hint.classList.add("faded");
+      }
+      if (extraUnlocked) {
+        targetExtraPos = readAct2Scroll();
+        var cRect = contactEl.getBoundingClientRect();
+        // Switch silently right when the opaque 100svh #contact darkroom curtain covers the full viewport!
+        activeAct = (cRect.top + cRect.height * 0.5 < window.innerHeight * 0.5) ? 2 : 1;
+      } else {
+        activeAct = 1;
+      }
+    }
+  }, { passive: true });
+
+  function attachDrag(elStage) {
+    elStage.addEventListener("pointerdown", function (e) {
+      dragging = true;
+      manualHold = false;
+      hasInteracted = true;
+      hint.classList.add("faded");
+      lastX = e.clientX;
+      lastY = e.clientY;
+      if (elStage.setPointerCapture) {
+        try { elStage.setPointerCapture(e.pointerId); } catch (_) {}
+      }
+    });
+  }
+  attachDrag(stage);
+  attachDrag(extraStage);
+
+  window.addEventListener("pointermove", function (e) {
+    if (!dragging) return;
+    var dx = e.clientX - lastX;
+    var dy = e.clientY - lastY;
+    lastX = e.clientX;
+    lastY = e.clientY;
+    targetAz += dx * 0.0075;
+    targetEl = Math.max(-1.15, Math.min(1.15, targetEl + dy * 0.006));
+  }, { passive: true });
+  function endDrag() {
+    if (!dragging) return;
+    dragging = false;
+    var twoPi = Math.PI * 2.0;
+    var diff = ((targetAz - HOME_AZ + Math.PI) % twoPi + twoPi) % twoPi - Math.PI;
+    targetAz = HOME_AZ + diff;
+    az = HOME_AZ + (((az - HOME_AZ + Math.PI) % twoPi + twoPi) % twoPi - Math.PI);
+    releaseTime = performance.now() * 0.001;
+  }
+  window.addEventListener("pointerup", endDrag);
+  window.addEventListener("pointercancel", endDrag);
+
+  if (qa) {
+    window.__unlockExtra = function () { unlockExtraArchive(false); };
+    window.__setState = function (pos, dAz, dEl) {
+      manualScroll = true;
+      manualHold = true;
+      activeAct = 1;
+      hint.classList.add("faded");
+      scrollPos = targetScrollPos = Math.max(0, Math.min(2, pos));
+      az = targetAz = HOME_AZ + (dAz || 0);
+      el = targetEl = HOME_EL + (dEl || 0);
+      updateWordDrum(scrollPos);
+    };
+    window.__setExtraState = function (pos, dAz, dEl) {
+      manualScroll = true;
+      manualHold = true;
+      activeAct = 2;
+      extraPos = targetExtraPos = Math.max(-1, Math.min(4, pos));
+      az = targetAz = HOME_AZ + (dAz || 0);
+      el = targetEl = HOME_EL + (dEl || 0);
+      updateExtraCaptions(extraPos);
+    };
+  }
+
+  var width = 0, height = 0, topReserve = 0, bottomReserve = 0;
+  var header = document.querySelector("header"), copy = document.querySelector(".stage-copy");
+  function measureLayout() {
+    topReserve = (header.offsetHeight + 8) / window.innerHeight;
+    var captionHeight = Math.max.apply(null, extraCaps.map(function (el) { return el.offsetHeight; }));
+    bottomReserve = (Math.max(copy.offsetHeight, captionHeight) + (parseFloat(getComputedStyle(copy).bottom) || 22) + 12) / window.innerHeight;
+  }
+  if (window.ResizeObserver) {
+    var layoutObserver = new ResizeObserver(measureLayout);
+    [header, copy].concat(extraCaps).forEach(function (el) { layoutObserver.observe(el); });
+  }
+  if (document.fonts) document.fonts.ready.then(measureLayout);
+  function resize() {
+    var dprCap = isMobile ? 1.5 : 2.0;
+    var dpr = Math.min(window.devicePixelRatio || 1, dprCap);
+    var w = Math.floor(window.innerWidth * dpr);
+    var h = Math.floor(window.innerHeight * dpr);
+    if (w && h && (canvas.width !== w || canvas.height !== h)) {
+      canvas.width = w;
+      canvas.height = h;
+      width = w;
+      height = h;
+      measureLayout();
+    }
+  }
+  window.addEventListener("resize", resize);
+  canvas.addEventListener("webglcontextlost", function (event) {
+    event.preventDefault();
+    generation++;
+    cancelAnimationFrame(frameId);
+    restoreExtra = restoreExtra || extraUnlocked || extraLoading;
+    extraUnlocked = extraLoading = false;
+    extraGPU = null;
+    showStatus("The graphics context was interrupted. Restoring the lenses…", false);
+  });
+  canvas.addEventListener("webglcontextrestored", function () { startGallery(true); });
+
+  function bindAttr(loc, size, stride, offset) {
+    if (loc < 0 || loc === undefined) return;
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, size, gl.FLOAT, false, stride, offset);
+  }
+  function unbindAttrs(attrs) {
+    for (var k in attrs) {
+      if (attrs[k] >= 0) gl.disableVertexAttribArray(attrs[k]);
+    }
+  }
+
+  function startGallery(restoring) {
+    var run = ++generation;
+    Promise.resolve().then(function () {
+      initGraphics();
+      if (restoring) return fetchBundleScript("./lenses-data.js");
+    }).then(function () { return uploadBundle("a", run); }).then(function (map) {
+      if (run !== generation) return;
+      showStatus("", false);
+      startFrames([map.moon, map.portrait, map.logo]);
+      if (restoreExtra) unlockExtraArchive(false);
+    }).catch(function (error) {
+      if (run !== generation || gl.isContextLost()) return;
+      showStatus("The interactive lenses could not load. Scroll down to see the studio and contact details.", true);
+      console.error(error);
+    });
+  }
+
+  function startFrames(lensesGPU) {
+    resize();
+    updateWordDrum(scrollPos);
+    var SLIDE_SPACING = 2.95;
+    var tStart = performance.now() * 0.001;
+    var prevT = tStart;
+    var lastStateKey = "";
+
+    function drawCausticPass(L, tiltY, tiltX, slideNdc, blendW) {
+      if (!L.causticSrcTex) return;
+      var prog = L.foldCoverage ? foldCausticProg : causticProg;
+      gl.colorMask(true, false, true, false);
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.ONE, gl.ONE);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.bindTexture(gl.TEXTURE_2D, L.causticSrcTex);
+
+      gl.useProgram(prog.p);
+      if (L.foldCoverage) {
+        gl.activeTexture(gl.TEXTURE3);
+        gl.bindTexture(gl.TEXTURE_2D, L.foldCoverage);
+        gl.uniform1i(prog.u.uHomeCoverage, 3);
+      } else {
+        gl.uniform1f(prog.u.uHalfSegM, L.meta.hsm);
+        gl.uniform1f(prog.u.uCapRM, L.meta.crm);
+        gl.uniform1f(prog.u.uShapeType, L.meta.s);
+      }
+      gl.uniform1i(prog.u.uCausticSrc, 0);
+      gl.uniform2f(prog.u.uTilt, tiltY, tiltX);
+      gl.uniform1f(prog.u.uSlideNdc, slideNdc);
+      gl.uniform1f(prog.u.uFocalZ, L.fz);
+      gl.uniform1f(prog.u.uBlendWeight, blendW);
+
+      gl.bindBuffer(gl.ARRAY_BUFFER, L.causticV);
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, L.causticI);
+      var cStride = 13 * 4;
+      bindAttr(prog.attrs.aPos,    3, cStride, 0);
+      bindAttr(prog.attrs.aSlope,  2, cStride, 12);
+      bindAttr(prog.attrs.aDslope, 4, cStride, 20);
+      bindAttr(prog.attrs.aHome,   3, cStride, 36);
+      bindAttr(prog.attrs.aMult,   1, cStride, 48);
+      gl.drawElements(gl.TRIANGLES, L.causticCount, gl.UNSIGNED_SHORT, 0);
+      unbindAttrs(prog.attrs);
+    }
+
+    function drawShadowPass(L, tiltY, tiltX, slideNdc, zShift) {
+      gl.disable(gl.BLEND);
+      gl.colorMask(false, true, false, false);
+      gl.useProgram(shadowProg.p);
+      gl.uniform2f(shadowProg.u.uTilt, tiltY, tiltX);
+      gl.uniform1f(shadowProg.u.uSlideNdc, slideNdc);
+      gl.uniform1f(shadowProg.u.uZShift, zShift || 0.0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, L.meshV);
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, L.meshI);
+      bindAttr(shadowProg.attrs.aPos, 3, 32, 0);
+      gl.drawElements(gl.TRIANGLES, L.meshCount, gl.UNSIGNED_SHORT, 0);
+      unbindAttrs(shadowProg.attrs);
+    }
+
+    // Equal-area disc sampling and a one-target-pixel tent on the receiver.
+    var N_PHOTONS = isMobile ? 110000 : 340000;
+    var photonArr = new Float32Array(N_PHOTONS * 2);
+    var goldenAngle = Math.PI * (3 - Math.sqrt(5));
+    for (var pi = 0; pi < N_PHOTONS; pi++) {
+      var radius = 0.5 * Math.sqrt((pi + 0.5) / N_PHOTONS);
+      photonArr[pi * 2] = radius * Math.cos(pi * goldenAngle);
+      photonArr[pi * 2 + 1] = radius * Math.sin(pi * goldenAngle);
+    }
+    var photonBuf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, photonBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, photonArr, gl.STATIC_DRAW);
+
+    function renderDual4SurfPhotons(M, Dg, tiltY, tiltX, mNdc, dNdc, dRelY, hasDaughter) {
+      var atlas = extraGPU.stack, u = photon4Prog.u;
+      gl.colorMask(true, false, false, false);
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.ONE, gl.ONE);
+      gl.activeTexture(gl.TEXTURE1);
+      gl.bindTexture(gl.TEXTURE_2D, atlas.tex);
+      gl.useProgram(photon4Prog.p);
+      gl.uniform1i(u.uStack, 1);
+      gl.uniform1f(u.uTile, atlas.tile);
+      gl.uniform1f(u.uNominalScale, atlas.nominalScale);
+      gl.uniform1f(u.uTargetSide, Dg.meta.side);
+      gl.uniform2f(u.uGrids, M.meta.gx, Dg.meta.gx);
+      gl.uniform2f(u.uHeightM, M.meta.zn, M.meta.zx);
+      gl.uniform2f(u.uHeightD, Dg.meta.zn, Dg.meta.zx);
+      gl.uniform2f(u.uEntry, M.meta.entryZ, Dg.meta.entryZ);
+      gl.uniform2f(u.uSlopeScale, M.meta.ms, Dg.meta.ms);
+      gl.uniform2f(u.uTilt, tiltY, tiltX);
+      gl.uniform1f(u.uSlideNdc, mNdc);
+      gl.uniform1f(u.uDaughterRelY, dRelY);
+      gl.uniform1f(u.uHasDaughter, hasDaughter ? 1 : 0);
+      var targetPitch = (0.715 / 0.996) * CAUSTIC_RES / Dg.meta.side;
+      var cellFilter = hasDaughter ? 1 - smoothstep(0.0, 0.045, Math.abs(dRelY) + Math.hypot(tiltX, tiltY)) : 0;
+      var pointSize = cellFilter > 0 ? Math.ceil(2 * targetPitch + 2) : 2 * targetPitch;
+      gl.uniform1f(u.uPointSz, Math.min(maxPointSize, pointSize));
+      gl.uniform1f(u.uReceiverSize, CAUSTIC_RES);
+      gl.uniform1f(u.uPitch, targetPitch);
+      gl.uniform1f(u.uCellFilter, cellFilter);
+      gl.uniform1f(u.uPhotonEnergy, 0.0145 * 340000 / N_PHOTONS);
+      gl.bindBuffer(gl.ARRAY_BUFFER, photonBuf);
+      bindAttr(photon4Prog.attrs.aRayXY, 2, 8, 0);
+      gl.uniform1f(u.uSheetId, 0);
+      gl.drawArrays(gl.POINTS, 0, N_PHOTONS);
+      var tilted = Math.abs(tiltY) + Math.abs(tiltX) > 0.00001;
+      if (hasDaughter && (dRelY !== 0 || tilted)) {
+        gl.uniform1f(u.uSheetId, 1);
+        gl.drawArrays(gl.POINTS, 0, N_PHOTONS);
+      }
+      unbindAttrs(photon4Prog.attrs);
+    }
+
+    // Compute exact Act II choreography (pos in [-1, 4]):
+    function computeAct2Frames(p) {
+      var items = [];
+      var d0 = p - 0.0;
+      if (Math.abs(d0) < 1.15) items.push({ kind: "single", L: extraGPU.heart, slide: d0 * SLIDE_SPACING, zShift: 0.0 });
+
+      var mSlide = (p < 1.0) ? (p - 1.0) * SLIDE_SPACING : (p <= 2.0 ? 0.0 : (p - 2.0) * SLIDE_SPACING);
+      var dSlide = (p - 2.0) * SLIDE_SPACING;
+      if (Math.abs(mSlide) < SLIDE_SPACING * 1.15 || (p > 1.0 && Math.abs(dSlide) < SLIDE_SPACING * 1.15)) {
+        var hasDaughter = p > 1.01 && Math.abs(dSlide) < SLIDE_SPACING * 1.15;
+        items.push({
+          kind: "dual",
+          mother: extraGPU.mother,
+          daughter: extraGPU.daughter,
+          mSlide: mSlide,
+          dSlide: dSlide,
+          hasDaughter: hasDaughter
+        });
+      }
+
+      var d3 = p - 3.0;
+      if (Math.abs(d3) < 1.15) items.push({ kind: "single", L: extraGPU.jelly, slide: d3 * SLIDE_SPACING, zShift: 0.0 });
+
+      var d4 = p - 4.0;
+      if (Math.abs(d4) < 1.15) items.push({ kind: "single", L: extraGPU.bonsai, slide: d4 * SLIDE_SPACING, zShift: 0.0 });
+      return items;
+    }
+
+    function renderCausticAndShadowFBO(tiltY, tiltX, act, pos) {
+      gl.activeTexture(gl.TEXTURE0);
+      gl.bindTexture(gl.TEXTURE_2D, null);
+      gl.activeTexture(gl.TEXTURE1);
+      gl.bindTexture(gl.TEXTURE_2D, null);
+
+      gl.bindFramebuffer(gl.FRAMEBUFFER, causticFbo);
+      gl.viewport(0, 0, CAUSTIC_RES, CAUSTIC_RES);
+      gl.disable(gl.DEPTH_TEST);
+      gl.colorMask(true, true, true, true);
+      gl.clearColor(0, 0, 0, 1);
+      gl.clear(gl.COLOR_BUFFER_BIT);
+
+      if (act === 1) {
+        for (var idx = 0; idx < lensesGPU.length; idx++) {
+          var delta = pos - idx;
+          if (Math.abs(delta) > 0.96) continue;
+          var L = lensesGPU[idx];
+          var slideNdc = delta * SLIDE_SPACING * 0.715;
+          drawCausticPass(L, tiltY, tiltX, slideNdc, 1.0);
+          drawShadowPass(L, tiltY, tiltX, slideNdc, 0.0);
+        }
+      } else if (extraGPU) {
+        var items = computeAct2Frames(pos);
+        for (var j = 0; j < items.length; j++) {
+          var it = items[j];
+          if (it.kind === "single") {
+            if (Math.abs(it.slide) > SLIDE_SPACING * 0.96) continue;
+            var sNdc = it.slide * 0.715;
+            var bw = (it.L === extraGPU.bonsai) ? 0.48 : 1.0;
+            drawCausticPass(it.L, tiltY, tiltX, sNdc, bw);
+            drawShadowPass(it.L, tiltY, tiltX, sNdc, it.zShift);
+          } else if (it.kind === "dual") {
+            var mNdc = it.mSlide * 0.715;
+            var dNdc = it.dSlide * 0.715;
+            var dRelY = (dNdc - mNdc) * (0.498 / 0.715);
+            // Both sheet passes use the same physical beam and receiver frame.
+            renderDual4SurfPhotons(it.mother, it.daughter, tiltY, tiltX, mNdc, dNdc, dRelY, it.hasDaughter);
+            drawShadowPass(it.mother, tiltY, tiltX, mNdc, 0.0);
+            if (it.hasDaughter) {
+              drawShadowPass(it.daughter, tiltY, tiltX, dNdc, 0.13);
+            }
+          }
+        }
+      }
+
+      gl.colorMask(true, true, true, true);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    }
+
+    function draw3DLens(L, lx, ly, slideScreenY, asp, mag, zShift) {
+      gl.activeTexture(gl.TEXTURE1);
+      gl.bindTexture(gl.TEXTURE_2D, L.surfTex);
+      gl.uniform2f(lensProg.u.uCentre, lx * 2.0 / asp, ly * 2.0 + slideScreenY);
+      gl.uniform1f(lensProg.u.uZShift, zShift || 0.0);
+      gl.uniform1f(lensProg.u.uMaxSlope, L.meta.ms);
+      gl.uniform1f(lensProg.u.uHalfSeg, L.meta.hs);
+      gl.uniform1f(lensProg.u.uCapR, L.meta.cr);
+      gl.uniform1f(lensProg.u.uZBack, L.meta.zb);
+      gl.uniform1f(lensProg.u.uZFrontBase, L.meta.zfb);
+      gl.uniform1f(lensProg.u.uZFrontSpan, L.meta.zfs);
+      gl.uniform1f(lensProg.u.uYHalf, L.meta.yh);
+      // Mesh XY spans two units per solved aperture diameter. Z uses the same scale.
+      gl.uniform1f(lensProg.u.uWallZ, L.meta.zb + 2 * L.fz);
+      gl.uniform2f(lensProg.u.uGrid, L.meta.gx, L.meta.gy);
+      gl.uniform1f(lensProg.u.uContourCount, L.contourCount);
+      gl.uniform1f(lensProg.u.uCenterY, L.cy3);
+      gl.uniform1f(lensProg.u.uDichroic, L.dichroic);
+
+      gl.bindBuffer(gl.ARRAY_BUFFER, L.meshV);
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, L.meshI);
+      bindAttr(lensProg.attrs.aPos,  3, 32, 0);
+      bindAttr(lensProg.attrs.aNorm, 3, 32, 12);
+      bindAttr(lensProg.attrs.aPart, 1, 32, 24);
+      bindAttr(lensProg.attrs.aRimH, 1, 32, 28);
+      gl.drawElements(gl.TRIANGLES, L.meshCount, gl.UNSIGNED_SHORT, 0);
+      unbindAttrs(lensProg.attrs);
+    }
+
+    function loop(nowMs) {
+      resize();
+      if (gl.isContextLost()) return;
+      var now = nowMs * 0.001;
+      var dt = Math.min(0.05, Math.max(0.001, now - prevT));
+      prevT = now;
+
+      // Gentle decay of overscroll charge only after user pauses pushing (>0.45s)
+      if (!extraUnlocked && !extraLoading && overscrollCharge > 0 && (now - lastChargePush > 0.45)) {
+        overscrollCharge = Math.max(0, overscrollCharge - dt * 160.0);
+        moreFill.style.width = Math.round((overscrollCharge / CHARGE_GOAL) * 100) + "%";
+      }
+
+      if (!dragging && !manualHold && (now - releaseTime > 0.22)) {
+        var retK = 1.0 - Math.exp(-dt * 1.45);
+        targetAz += (HOME_AZ - targetAz) * retK;
+        targetEl += (HOME_EL - targetEl) * retK;
+      }
+
+      var followK = dragging ? (1.0 - Math.exp(-dt * 16.0)) : (1.0 - Math.exp(-dt * 7.0));
+      az += (targetAz - az) * followK;
+      el += (targetEl - el) * followK;
+
+      if (!manualScroll) {
+        scrollPos += (targetScrollPos - scrollPos) * (1.0 - Math.exp(-dt * 10.5));
+        if (extraUnlocked) {
+          extraPos += (targetExtraPos - extraPos) * (1.0 - Math.exp(-dt * 10.5));
+        }
+      }
+      updateWordDrum(scrollPos);
+      if (extraUnlocked) updateExtraCaptions(extraPos);
+
+      var elapsed = now - tStart;
+      var idleMotion = manualHold || reducedMotion.matches ? 0.0 : (activeAct === 2 && extraGPU ? smoothstep(0.05, 0.8, extraPos) : 1.0);
+      var breathY = idleMotion * Math.sin(elapsed * 0.48) * 0.012;
+      var breathX = idleMotion * Math.cos(elapsed * 0.37) * 0.009;
+
+      var curAz = az + breathY;
+      var curEl = el + breathX;
+      var optTiltY = curAz - HOME_AZ;
+      var optTiltX = curEl - HOME_EL;
+
+      var curAct = (activeAct === 2 && extraGPU) ? 2 : 1;
+      var curPos = (curAct === 2) ? extraPos : scrollPos;
+
+      if (width && height) {
+        var asp = width / height, isWide = asp > 0.95;
+        var logoT = curAct === 1 ? smoothstep(1.15, 1.98, scrollPos) : 0.0;
+        var heartT = curAct === 2 ? 1.0 - smoothstep(0.35, 0.85, extraPos) : 0.0;
+        var jellyT = curAct === 2 ? smoothstep(2.45, 2.85, extraPos) * (1.0 - smoothstep(3.15, 3.55, extraPos)) : 0.0;
+        var bonsaiT = curAct === 2 ? smoothstep(3.25, 3.95, extraPos) : 0.0;
+        var dichroicAmt = jellyT;
+        var room = Math.max(0.12, 1 - topReserve - bottomReserve);
+        var wallScale = isWide ? 0.46 : Math.min(0.46 * asp, 0.34 * room);
+        var mag = isWide ? 0.56 : Math.min(0.44 * asp, 0.94 * (room - 2 * wallScale));
+        var wallCenterX = isWide ? 0.35 : 0;
+        var wallCenterY = isWide ? 0.02 + logoT * 0.055 :
+          0.5 - topReserve - wallScale - 0.4 * (room - 2 * wallScale - mag);
+        var baseLensX = isWide ? 0.02 : 0;
+        var baseLensY = isWide ? 0.01 : wallCenterY - wallScale - 0.5 * mag;
+        var jellyLensX = isWide ? baseLensX - 0.085 : 0;
+        var lensCenterX = isWide ? baseLensX + logoT * 0.14 - jellyT * 0.085 - bonsaiT * 0.02 : 0;
+        var lensCenterY = isWide ? baseLensY - logoT * 0.19 + bonsaiT * 0.05 :
+          baseLensY + mag * (0.40 * logoT + 0.64 * bonsaiT);
+        // One full step clears either clipping plane even for a tilted unit disc.
+        var maxCentre = 2 * Math.max(Math.abs(baseLensY), Math.abs(lensCenterY));
+        SLIDE_SPACING = asp < 0.85 ? Math.max(2.95, (1.02 + maxCentre + 1.25 * mag) / mag) : 2.95;
+        var stateKey = [curAct,optTiltY.toFixed(4),optTiltX.toFixed(4),curPos.toFixed(4),SLIDE_SPACING.toFixed(4)].join("_");
+        if (stateKey !== lastStateKey) {
+          renderCausticAndShadowFBO(optTiltY, optTiltX, curAct, curPos);
+          lastStateKey = stateKey;
+        }
+        gl.viewport(0, 0, width, height);
+
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, causticTex);
+        gl.activeTexture(gl.TEXTURE2);
+        gl.bindTexture(gl.TEXTURE_2D, wallTex);
+
+        gl.disable(gl.DEPTH_TEST);
+        gl.useProgram(bgProg.p);
+        gl.uniform1i(bgProg.u.uCaustic, 0);
+        gl.uniform1i(bgProg.u.uWallTex, 2);
+        gl.uniform2f(bgProg.u.uViewport, width, height);
+        gl.uniform2f(bgProg.u.uWallCenter, wallCenterX, wallCenterY);
+        gl.uniform1f(bgProg.u.uWallScale, wallScale);
+        gl.uniform2f(bgProg.u.uLensCenter, lensCenterX, lensCenterY);
+        gl.uniform1f(bgProg.u.uDichroicAmt, dichroicAmt);
+        gl.uniform1f(bgProg.u.uFoldGamma, heartT);
+        gl.uniform1f(bgProg.u.uSpotDim, bonsaiT);
+        gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+        bindAttr(bgProg.attrs.aPos, 2, 0, 0);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+        unbindAttrs(bgProg.attrs);
+
+        gl.enable(gl.DEPTH_TEST);
+        gl.clear(gl.DEPTH_BUFFER_BIT);
+        gl.depthFunc(gl.LEQUAL);
+        gl.useProgram(lensProg.p);
+        gl.uniform1i(lensProg.u.uCaustic, 0);
+        gl.uniform1i(lensProg.u.uLensSurf, 1);
+        gl.uniform1i(lensProg.u.uWallTex, 2);
+        gl.uniform2f(lensProg.u.uViewport, width, height);
+        gl.uniform2f(lensProg.u.uWallCenter, wallCenterX, wallCenterY);
+        gl.uniform1f(lensProg.u.uWallScale, wallScale);
+        gl.uniform2f(lensProg.u.uLensCenter, lensCenterX, lensCenterY);
+        gl.uniform1f(lensProg.u.uDichroicAmt, dichroicAmt);
+        gl.uniform1f(lensProg.u.uFoldGamma, heartT);
+        gl.uniform1f(lensProg.u.uSpotDim, bonsaiT);
+
+        gl.uniform2f(lensProg.u.uScale, mag / asp, mag);
+        gl.uniform3f(lensProg.u.uAngles, curEl, curAz, 0.0);
+
+        if (curAct === 1) {
+          for (var idx2 = 0; idx2 < lensesGPU.length; idx2++) {
+            var delta2 = scrollPos - idx2;
+            if (Math.abs(delta2) > 1.15) continue;
+            var L2 = lensesGPU[idx2];
+            var lx = (idx2 === 2) ? lensCenterX : baseLensX;
+            var ly = (idx2 === 2) ? lensCenterY : baseLensY;
+            draw3DLens(L2, lx, ly, delta2 * SLIDE_SPACING * mag, asp, mag, 0.0);
+          }
+        } else if (extraGPU) {
+          var items2 = computeAct2Frames(extraPos);
+          for (var k2 = 0; k2 < items2.length; k2++) {
+            var it2 = items2[k2];
+            if (it2.kind === "single") {
+              var lx2 = (it2.L === extraGPU.jelly) ? jellyLensX : ((it2.L === extraGPU.bonsai) ? lensCenterX : baseLensX);
+              var ly2 = (it2.L === extraGPU.bonsai) ? lensCenterY : baseLensY;
+              draw3DLens(it2.L, lx2, ly2, it2.slide * mag, asp, mag, it2.zShift);
+            } else if (it2.kind === "dual") {
+              // Draw Mother behind, then Daughter slightly in front (zShift=+0.13) so both clear discs stack in 3D!
+              draw3DLens(it2.mother, baseLensX, baseLensY, it2.mSlide * mag, asp, mag, 0.0);
+              if (it2.hasDaughter) {
+                draw3DLens(it2.daughter, baseLensX, baseLensY, it2.dSlide * mag, asp, mag, 0.13);
+              }
+            }
+          }
+        }
+      }
+
+      frameId = requestAnimationFrame(loop);
+    }
+    frameId = requestAnimationFrame(loop);
+  }
+  startGallery(false);
+})();
+</script>
+</body>
+</html>
